@@ -1,0 +1,12 @@
+body { padding: 16px; }
+.step { width: 640px; margin: 0 auto; background: #2a2639; border-radius: 10px; padding: 16px 22px 18px; box-sizing: border-box; }
+.step header.plain { text-align: center; }
+.step header.plain h1 { margin: .4rem 0; }
+.step .plainlist { list-style: none; display: flex; gap: 2rem; padding: 0; margin: 0; }
+.step .plainlist li { text-align: center; flex: 1; }
+.step .plainlist li img { width: 64px; border-radius: 12px; }
+.step .plainlist li p { color: #a8a2b8; font-size: .85rem; margin: 0; }
+.step menu { margin: 0 0 .5rem; }
+.step .hint { color: #a8a2b8; font-size: .85rem; margin: .25rem 0 0; }
+.step .result { font-size: 1.1rem; font-weight: 600; }
+.step #core-concepts { padding: 0; background: none; margin: 0; }

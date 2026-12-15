@@ -1,0 +1,4 @@
+header { display: flex; flex-direction: column; align-items: center; margin-bottom: 2rem; text-align: center; }
+header img { width: 80px; }
+header h1 { margin: 0.5rem 0; letter-spacing: 0.1em; text-transform: uppercase; }
+header p { color: #a8a2b8; margin: 0; }

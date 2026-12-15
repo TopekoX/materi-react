@@ -1,0 +1,8 @@
+.venv/
+site/
+__pycache__/
+*.pyc
+.shots/
+venv-freeze.txt
+node_modules/
+source/dist/

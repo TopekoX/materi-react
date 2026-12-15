@@ -1,0 +1,5 @@
+.preview { padding: 6px 4px 10px; }
+.preview .box { border: 1px dashed #94a3b8; padding: 4px 12px; border-radius: 6px; }
+.preview .imgs { display: flex; gap: 14px; }
+.preview menu { display: flex; gap: 6px; padding: 0; margin: 0 0 8px; }
+.preview ul { margin: 0 0 8px; }

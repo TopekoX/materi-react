@@ -1,0 +1,14 @@
+body { margin: 0; padding: 24px; font-family: system-ui, sans-serif; background: #1d1a27; color: #e4e0ee; }
+#player { text-align: center; margin-bottom: 18px; }
+#player h2 { margin: 0 0 10px; color: #f6c453; }
+#player input { padding: .45rem .6rem; border-radius: 4px; border: 1px solid #4b4565; background: #d9d3ea; color: #1d1a27; }
+button { padding: .45rem .9rem; border-radius: 4px; border: 0; background: #f6c453; color: #2a2639; font-weight: 700; cursor: pointer; }
+#player button { margin-left: .5rem; }
+#challenges { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; max-width: 920px; margin: 0 auto; }
+.challenge { width: 200px; text-align: center; background: #2a2639; border-radius: 10px; padding: 12px 14px 16px; }
+.challenge h2 { margin: 0 0 6px; text-transform: uppercase; letter-spacing: .06em; font-size: 1rem; }
+.challenge-time { border: 1px solid #4b4565; display: inline-block; padding: .15rem .6rem; border-radius: 4px; margin: .2rem 0 .6rem; }
+.challenge .active { color: #f6c453; }
+.result-modal { background: #f3efe9; color: #1d1a27; border: 0; border-radius: 8px; padding: 1.2rem 2rem; text-align: center; min-width: 320px; }
+.result-modal::backdrop { background: rgba(0,0,0,.7); }
+.result-modal h2 { margin: 0 0 .6rem; }

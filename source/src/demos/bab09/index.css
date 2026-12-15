@@ -1,0 +1,17 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #1d1a27; color: #e4e0ee; }
+header { text-align: center; padding: 14px 0 4px; }
+header h1 { margin: 0; color: #f6c453; }
+header p { margin: 4px 0 0; color: #b9b3c9; }
+main { max-width: 640px; margin: 0 auto; padding: 10px 20px 24px; }
+.places-category { background: #2a2639; border-radius: 10px; padding: 8px 18px 14px; margin-top: 14px; }
+.places-category h2 { font-size: 1.05rem; margin: 6px 0 8px; }
+.fallback { color: #a8a2b8; margin: 4px 0; }
+.places { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.places button { background: #3b3552; color: #e4e0ee; border: 1px solid #4b4565; border-radius: 6px; padding: .5rem .8rem; cursor: pointer; }
+.places button span { color: #f6c453; font-size: .85rem; }
+.modal { background: #f3efe9; color: #1d1a27; border: 0; border-radius: 8px; padding: 1rem 2rem 1.4rem; text-align: center; min-width: 320px; }
+.modal::backdrop { background: rgba(0,0,0,.7); }
+.modal h2 { margin: 0 0 .4rem; }
+.modal .actions { display: flex; justify-content: center; gap: 10px; margin: 12px 0; }
+.modal button { padding: .45rem 1.1rem; border: 0; border-radius: 4px; background: #f6c453; color: #2a2639; font-weight: 700; cursor: pointer; }
+.modal progress { width: 100%; }

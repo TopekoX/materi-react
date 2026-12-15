@@ -1,0 +1,334 @@
+# ---------------------------------------------------------------------------
+# Reusable MkDocs + Material template.
+# To start a new subject, edit: site identity, `nav`, and (optionally) palette.
+# ---------------------------------------------------------------------------
+
+# --- Site identity (EDIT PER SUBJECT) --------------------------------------
+site_name: Belajar React
+site_description: Materi belajar React.
+
+# --- Theme (shared) --------------------------------------------------------
+theme:
+  name: material
+  language: en
+  font: false # system fonts; no Google Fonts request
+  features:
+    - toc.follow
+    - navigation.indexes
+    - navigation.path # breadcrumbs
+    - navigation.footer # previous / next links
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  # Native three-state switcher: System -> Light -> Dark.
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: "Theme: system (click for light)"
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: "Theme: light (click for dark)"
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: "Theme: dark (click for system)"
+
+# --- Navigation (EDIT PER SUBJECT) -----------------------------------------
+nav:
+  - Home: index.md
+  - 'Pengenalan':
+      - bab/01-pengenalan/index.md
+      - 'Apa itu React dan Kenapa Dipakai?': bab/01-pengenalan/01-apa-itu-react-dan-kenapa-dipakai.md
+      - 'React vs "Vanilla JavaScript"': bab/01-pengenalan/02-react-vs-vanilla-javascript.md
+      - 'Latihan: Mengedit Aplikasi React Pertama': bab/01-pengenalan/03-latihan-mengedit-aplikasi-react-pertama.md
+      - 'Tentang Kursus & Cara Belajar': bab/01-pengenalan/04-tentang-kursus-cara-belajar.md
+      - 'Membuat Proyek React': bab/01-pengenalan/05-membuat-proyek-react.md
+      - 'Kenapa Butuh Setup Proyek Khusus?': bab/01-pengenalan/06-kenapa-butuh-setup-proyek-khusus.md
+      - 'Kode Lengkap': bab/01-pengenalan/07-kode-lengkap.md
+  - 'Penyegaran JavaScript':
+      - bab/02-javascript-refresher/index.md
+      - 'JavaScript di Halaman Web & Perbedaan Proyek React': bab/02-javascript-refresher/01-javascript-di-halaman-web-perbedaan-proy.md
+      - 'Proyek React Memakai Build Process': bab/02-javascript-refresher/02-proyek-react-memakai-build-process.md
+      - '`import` & `export`': bab/02-javascript-refresher/03-import-export.md
+      - 'Variabel & Nilai': bab/02-javascript-refresher/04-variabel-nilai.md
+      - 'Operator': bab/02-javascript-refresher/05-operator.md
+      - 'Fungsi & Parameter': bab/02-javascript-refresher/06-fungsi-parameter.md
+      - 'Arrow Function': bab/02-javascript-refresher/07-arrow-function.md
+      - 'Objek & Class': bab/02-javascript-refresher/08-objek-class.md
+      - 'Array & Method Array': bab/02-javascript-refresher/09-array-method-array.md
+      - 'Destructuring': bab/02-javascript-refresher/10-destructuring.md
+      - 'Spread Operator': bab/02-javascript-refresher/11-spread-operator.md
+      - 'Control Structures': bab/02-javascript-refresher/12-control-structures.md
+      - 'Memanipulasi DOM, Bukan dengan React!': bab/02-javascript-refresher/13-memanipulasi-dom-bukan-dengan-react.md
+      - 'Fungsi sebagai Nilai': bab/02-javascript-refresher/14-fungsi-sebagai-nilai.md
+      - 'Fungsi di Dalam Fungsi': bab/02-javascript-refresher/15-fungsi-di-dalam-fungsi.md
+      - 'Reference vs Primitive Values': bab/02-javascript-refresher/16-reference-vs-primitive-values.md
+      - 'Kode Lengkap': bab/02-javascript-refresher/17-kode-lengkap.md
+  - 'Dasar React: Komponen, JSX, Props & State':
+      - bab/03-dasar-react/index.md
+      - 'Semua Tentang Komponen': bab/03-dasar-react/01-semua-tentang-komponen.md
+      - 'Menyiapkan Proyek Awal': bab/03-dasar-react/02-menyiapkan-proyek-awal.md
+      - 'JSX & Komponen React': bab/03-dasar-react/03-jsx-komponen-react.md
+      - 'Membuat & Memakai Komponen Kustom': bab/03-dasar-react/04-membuat-memakai-komponen-kustom.md
+      - 'Komponen & Ekstensi File': bab/03-dasar-react/05-komponen-ekstensi-file.md
+      - 'Component Tree': bab/03-dasar-react/06-component-tree.md
+      - 'Menampilkan Nilai Dinamis': bab/03-dasar-react/07-menampilkan-nilai-dinamis.md
+      - 'Atribut Dinamis & Memuat File Gambar': bab/03-dasar-react/08-atribut-dinamis-memuat-file-gambar.md
+      - 'Props: Membuat Komponen Reusable': bab/03-dasar-react/09-props-membuat-komponen-reusable.md
+      - 'Sintaks Props Alternatif': bab/03-dasar-react/10-sintaks-props-alternatif.md
+      - 'Struktur Proyek & File CSS': bab/03-dasar-react/11-struktur-proyek-file-css.md
+      - 'Komposisi Komponen: Prop `children`': bab/03-dasar-react/12-komposisi-komponen-prop-children.md
+      - 'Menangani Event': bab/03-dasar-react/13-menangani-event.md
+      - 'Fungsi sebagai Props & Argumen Kustom': bab/03-dasar-react/14-fungsi-sebagai-props-argumen-kustom.md
+      - 'Cara yang SALAH Memperbarui UI': bab/03-dasar-react/15-cara-yang-salah-memperbarui-ui.md
+      - 'State & Hooks': bab/03-dasar-react/16-state-hooks.md
+      - 'Menurunkan Data dari State': bab/03-dasar-react/17-menurunkan-data-dari-state.md
+      - 'Menampilkan Konten Bersyarat': bab/03-dasar-react/18-menampilkan-konten-bersyarat.md
+      - 'Styling Dinamis': bab/03-dasar-react/19-styling-dinamis.md
+      - 'Menampilkan List Secara Dinamis': bab/03-dasar-react/20-menampilkan-list-secara-dinamis.md
+      - 'Kode Lengkap': bab/03-dasar-react/21-kode-lengkap.md
+  - 'Deep Dive: Komponen, State & Proyek Latihan':
+      - bab/04-deep-dive/index.md
+      - 'Pengantar Section & Kamu Tidak Harus Memakai JSX': bab/04-deep-dive/01-modul-tanpa-jsx.md
+      - 'Bekerja dengan Fragment': bab/04-deep-dive/02-fragment.md
+      - 'Kapan Sebaiknya Memecah Komponen?': bab/04-deep-dive/03-kapan-memecah-komponen.md
+      - 'Memecah Komponen Berdasarkan Fitur & State': bab/04-deep-dive/04-memecah-berdasarkan-fitur.md
+      - 'Masalah: Props Tidak Diteruskan ke Elemen Dalam': bab/04-deep-dive/05-props-tidak-diteruskan.md
+      - 'Meneruskan Props ke Elemen Terbungkus': bab/04-deep-dive/06-meneruskan-props.md
+      - 'Bekerja dengan Beberapa "Slot" JSX': bab/04-deep-dive/07-beberapa-slot-jsx.md
+      - 'Mengatur Tipe Komponen secara Dinamis': bab/04-deep-dive/08-tipe-komponen-dinamis.md
+      - 'Nilai Default untuk Props': bab/04-deep-dive/09-nilai-default-props.md
+      - 'Menuju Proyek Berikutnya & Tidak Semua Konten Harus di Komponen': bab/04-deep-dive/10-proyek-berikutnya-konten-di-luar-komponen.md
+      - 'Proyek Baru: Langkah Awal Tic-Tac-Toe': bab/04-deep-dive/11-langkah-awal-tic-tac-toe.md
+      - 'Pengulangan Konsep: Memecah Komponen & Membuat Komponen Reusable': bab/04-deep-dive/12-memecah-komponen-reusable.md
+      - 'Pengulangan Konsep: Bekerja dengan State': bab/04-deep-dive/13-state-player.md
+      - 'Instance Komponen Bekerja Terisolasi': bab/04-deep-dive/14-instance-terisolasi.md
+      - 'Konten Bersyarat & Cara yang Kurang Optimal Memperbarui State': bab/04-deep-dive/15-konten-bersyarat-suboptimal.md
+      - 'Praktik Terbaik: Memperbarui State Berdasarkan State Sebelumnya': bab/04-deep-dive/16-memperbarui-state-berdasarkan-state-lama.md
+      - 'User Input & Two-Way Binding': bab/04-deep-dive/17-input-dua-arah.md
+      - 'Menampilkan List Multi-Dimensi': bab/04-deep-dive/18-daftar-multidimensi.md
+      - 'Praktik Terbaik: Memperbarui State Objek secara Immutable': bab/04-deep-dive/19-state-objek-immutable.md
+      - 'Lifting State Up': bab/04-deep-dive/20-lifting-state-up.md
+      - 'Hindari State yang Beririsan!': bab/04-deep-dive/21-hindari-state-beririsan.md
+      - 'Lebih Baik Pakai Nilai Turunan & Hindari State yang Tidak Perlu': bab/04-deep-dive/22-nilai-turunan.md
+      - 'Menurunkan State dari Props': bab/04-deep-dive/23-turunan-dari-props.md
+      - 'Berbagi State di Antar Komponen': bab/04-deep-dive/24-berbagi-state.md
+      - 'Mengurangi Pengelolaan State & Mengenali State yang Tidak Perlu': bab/04-deep-dive/25-kurangi-state.md
+      - 'Menonaktifkan Tombol Secara Kondisional': bab/04-deep-dive/26-menonaktifkan-tombol.md
+      - 'Memindahkan Data ke File Terpisah': bab/04-deep-dive/27-data-terpisah.md
+      - 'Mengangkat Nilai Turunan': bab/04-deep-dive/28-angkat-nilai-turunan.md
+      - 'Menurunkan Nilai dari Nilai Turunan Lain': bab/04-deep-dive/29-turunan-dari-turunan.md
+      - 'Layar "Game Over" & Memeriksa Seri': bab/04-deep-dive/30-game-over-seri.md
+      - 'Kenapa Immutability Selalu Penting': bab/04-deep-dive/31-kenapa-immutability-penting.md
+      - 'Kapan TIDAK Mengangkat State': bab/04-deep-dive/32-kapan-tidak-lifting.md
+      - 'Alternatif untuk Lifting State Up': bab/04-deep-dive/33-alternatif-lifting.md
+      - 'Penyempurnaan Akhir & Memperbaiki Komponen': bab/04-deep-dive/34-penyempurnaan-akhir.md
+      - 'Proyek Latihan: Investment Calculator (Pengantar & Tantangan)': bab/04-deep-dive/35-investment-pengantar.md
+      - 'Menambah Komponen Header': bab/04-deep-dive/36-investment-header.md
+      - 'Memulai Komponen User Input': bab/04-deep-dive/37-investment-user-input.md
+      - 'Menangani Event & Two-Way Binding': bab/04-deep-dive/38-investment-events.md
+      - 'Lifting State Up (Investment Calculator)': bab/04-deep-dive/39-investment-lifting.md
+      - 'Menghitung Nilai & Menangani Angka dengan Benar': bab/04-deep-dive/40-investment-hitung-angka.md
+      - 'Menampilkan Hasil dalam List & Menurunkan Nilai Lain': bab/04-deep-dive/41-investment-hasil-list.md
+      - 'Menampilkan Konten Secara Kondisional (Investment Calculator)': bab/04-deep-dive/42-investment-bersyarat.md
+      - 'Kode Lengkap': bab/04-deep-dive/43-kode-lengkap.md
+  - 'Styling Komponen React':
+      - bab/05-styling/index.md
+      - 'Memecah CSS ke Beberapa File': bab/05-styling/01-memecah-css-ke-beberapa-file.md
+      - 'CSS Vanilla: Kelebihan dan Kekurangan': bab/05-styling/02-css-vanilla-kelebihan-dan-kekurangan.md
+      - 'CSS Vanilla Tidak Ter-scope ke Komponen': bab/05-styling/03-css-vanilla-tidak-ter-scope-ke-komponen.md
+      - 'Inline Style': bab/05-styling/04-inline-style.md
+      - 'Style Inline Dinamis & Bersyarat': bab/05-styling/05-style-inline-dinamis-bersyarat.md
+      - 'Class CSS Dinamis dan Bersyarat': bab/05-styling/06-class-css-dinamis-dan-bersyarat.md
+      - 'CSS Modules: CSS yang Ter-scope': bab/05-styling/07-css-modules-css-yang-ter-scope.md
+      - 'Tailwind CSS': bab/05-styling/08-tailwind-css.md
+      - 'Perbandingan Teknik': bab/05-styling/09-perbandingan-teknik.md
+      - 'Kode Lengkap': bab/05-styling/10-kode-lengkap.md
+  - 'Debugging Aplikasi React':
+      - bab/06-debugging/index.md
+      - 'Memahami Pesan Error': bab/06-debugging/01-memahami-pesan-error.md
+      - 'Bekerja dengan Stack Trace dan `console.log`': bab/06-debugging/02-bekerja-dengan-stack-trace-dan-console-l.md
+      - 'Kasus Nyata: Daftar yang Tidak Bertambah': bab/06-debugging/03-kasus-nyata-daftar-yang-tidak-bertambah.md
+      - 'Memperbaiki Bug `key`': bab/06-debugging/04-memperbaiki-bug-key.md
+      - 'StrictMode': bab/06-debugging/05-strictmode.md
+      - 'React Developer Tools': bab/06-debugging/06-react-developer-tools.md
+      - 'Breakpoint dan `debugger`': bab/06-debugging/07-breakpoint-dan-debugger.md
+      - 'Kode Lengkap': bab/06-debugging/08-kode-lengkap.md
+  - 'Refs & Portals':
+      - bab/07-refs-portals/index.md
+      - 'Refs: Mengakses Elemen HTML': bab/07-refs-portals/01-refs-mengakses-elemen-html.md
+      - 'Ref vs State': bab/07-refs-portals/02-ref-vs-state.md
+      - 'Ref untuk Nilai Non-DOM (Timer)': bab/07-refs-portals/03-ref-untuk-nilai-non-dom-timer.md
+      - 'Forwarding Ref & `useImperativeHandle`': bab/07-refs-portals/04-forwarding-ref-useimperativehandle.md
+      - 'Portals': bab/07-refs-portals/05-portals.md
+      - 'Kode Lengkap — Timer Challenge': bab/07-refs-portals/06-kode-lengkap-timer-challenge.md
+  - 'Context API & useReducer':
+      - bab/08-context-reducer/index.md
+      - 'Masalah Prop Drilling': bab/08-context-reducer/01-masalah-prop-drilling.md
+      - 'Membuat Context': bab/08-context-reducer/02-membuat-context.md
+      - 'Menyediakan & Menghubungkan ke State': bab/08-context-reducer/03-menyediakan-menghubungkan-ke-state.md
+      - 'Mengonsumsi Context': bab/08-context-reducer/04-mengonsumsi-context.md
+      - '`useReducer`': bab/08-context-reducer/05-usereducer.md
+      - 'Kode Lengkap': bab/08-context-reducer/06-kode-lengkap.md
+  - 'Side Effects & `useEffect`':
+      - bab/09-useeffect/index.md
+      - 'Apa itu Side Effect?': bab/09-useeffect/01-apa-itu-side-effect.md
+      - 'Dasar `useEffect`': bab/09-useeffect/02-dasar-useeffect.md
+      - 'Tidak Semua Side Effect Butuh useEffect': bab/09-useeffect/03-tidak-semua-side-effect-butuh-useeffect.md
+      - 'Dependensi Efek': bab/09-useeffect/04-dependensi-efek.md
+      - 'Fungsi Cleanup': bab/09-useeffect/05-fungsi-cleanup.md
+      - 'Dependensi Fungsi & `useCallback`': bab/09-useeffect/06-dependensi-fungsi-usecallback.md
+      - 'Contoh: Progress Bar dengan Interval': bab/09-useeffect/07-contoh-progress-bar-dengan-interval.md
+      - 'Kode Lengkap': bab/09-useeffect/08-kode-lengkap.md
+  - 'Di Balik Layar React & Optimasi':
+      - bab/10-optimasi/index.md
+      - 'Cara React Merender': bab/10-optimasi/01-cara-react-merender.md
+      - 'Profiler': bab/10-optimasi/02-profiler.md
+      - '`memo()`': bab/10-optimasi/03-memo.md
+      - 'Struktur yang Cerdas': bab/10-optimasi/04-struktur-yang-cerdas.md
+      - '`useCallback` & `useMemo`': bab/10-optimasi/05-usecallback-usememo.md
+      - 'Gunakan `key` untuk Mereset Komponen': bab/10-optimasi/06-gunakan-key-untuk-mereset-komponen.md
+      - 'Kode Lengkap': bab/10-optimasi/07-kode-lengkap.md
+  - 'Mengirim HTTP Request':
+      - bab/11-http/index.md
+      - 'Jangan Terhubung Langsung ke Database': bab/11-http/01-jangan-terhubung-langsung-ke-database.md
+      - 'Cara yang SALAH': bab/11-http/02-cara-yang-salah.md
+      - 'GET via `useEffect`, async/await, Loading & Error': bab/11-http/03-get-via-useeffect-async-await-loading-er.md
+      - 'Refaktor: Fungsi HTTP Terpisah': bab/11-http/04-refaktor-fungsi-http-terpisah.md
+      - 'POST / PUT': bab/11-http/05-post-put.md
+      - 'Optimistic Updating': bab/11-http/06-optimistic-updating.md
+      - 'DELETE': bab/11-http/07-delete.md
+      - 'Kode Lengkap': bab/11-http/08-kode-lengkap.md
+  - 'Custom Hooks':
+      - bab/12-custom-hooks/index.md
+      - 'Aturan Hooks': bab/12-custom-hooks/01-aturan-hooks.md
+      - 'Membuat Custom Hook': bab/12-custom-hooks/02-membuat-custom-hook.md
+      - 'Memakai Hook': bab/12-custom-hooks/03-memakai-hook.md
+      - 'Mengekspos Fungsi dari Hook': bab/12-custom-hooks/04-mengekspos-fungsi-dari-hook.md
+      - 'Kode Lengkap': bab/12-custom-hooks/05-kode-lengkap.md
+  - 'Form & Input Pengguna':
+      - bab/13-forms/index.md
+      - 'Menangani Submit': bab/13-forms/01-menangani-submit.md
+      - 'Mengambil Nilai: 3 Cara': bab/13-forms/02-mengambil-nilai-3-cara.md
+      - 'Reset Form': bab/13-forms/03-reset-form.md
+      - 'Validasi': bab/13-forms/04-validasi.md
+      - 'Form Actions (React 19)': bab/13-forms/05-form-actions-react-19.md
+      - '`useFormStatus` & `useOptimistic`': bab/13-forms/06-useformstatus-useoptimistic.md
+      - 'Kode Lengkap': bab/13-forms/07-kode-lengkap.md
+  - 'Redux & Redux Toolkit':
+      - bab/14-redux/index.md
+      - 'Kenapa Redux?': bab/14-redux/01-kenapa-redux.md
+      - 'Cara Kerja Redux': bab/14-redux/02-cara-kerja-redux.md
+      - 'Instalasi': bab/14-redux/03-instalasi.md
+      - 'Slice dengan Redux Toolkit': bab/14-redux/04-slice-dengan-redux-toolkit.md
+      - 'Menyediakan Store': bab/14-redux/05-menyediakan-store.md
+      - 'Membaca & Mengubah State': bab/14-redux/06-membaca-mengubah-state.md
+      - 'Beberapa Slice': bab/14-redux/07-beberapa-slice.md
+      - 'Redux & Kode Asinkron (Thunk)': bab/14-redux/08-redux-kode-asinkron-thunk.md
+      - 'Kode Lengkap': bab/14-redux/09-kode-lengkap.md
+  - 'Multi-Page SPA dengan React Router':
+      - bab/15-router/index.md
+      - 'Routing di SPA': bab/15-router/01-routing-di-spa.md
+      - 'Mendefinisikan Route': bab/15-router/02-mendefinisikan-route.md
+      - 'Link & NavLink': bab/15-router/03-link-navlink.md
+      - 'Layout & Nested Routes': bab/15-router/04-layout-nested-routes.md
+      - 'Navigasi Programatik & Parameter': bab/15-router/05-navigasi-programatik-parameter.md
+      - 'Loader: Mengambil Data Sebelum Render': bab/15-router/06-loader-mengambil-data-sebelum-render.md
+      - 'Action: Mengirim Data': bab/15-router/07-action-mengirim-data.md
+      - 'Kode Lengkap': bab/15-router/08-kode-lengkap.md
+  - 'Autentikasi di Aplikasi React':
+      - bab/16-autentikasi/index.md
+      - 'Cara Kerja Autentikasi': bab/16-autentikasi/01-cara-kerja-autentikasi.md
+      - 'Query Parameter untuk Mode Login/Signup': bab/16-autentikasi/02-query-parameter-untuk-mode-login-signup.md
+      - 'Action Login/Signup': bab/16-autentikasi/03-action-login-signup.md
+      - 'Utilitas Token': bab/16-autentikasi/04-utilitas-token.md
+      - 'Melampirkan Token ke Request': bab/16-autentikasi/05-melampirkan-token-ke-request.md
+      - 'Logout': bab/16-autentikasi/06-logout.md
+      - 'UI Berdasar Status Login & Proteksi Route': bab/16-autentikasi/07-ui-berdasar-status-login-proteksi-route.md
+      - 'Auto Logout': bab/16-autentikasi/08-auto-logout.md
+      - 'Kode Lengkap': bab/16-autentikasi/09-kode-lengkap.md
+  - 'Deploy Aplikasi React':
+      - bab/17-deploy/index.md
+      - 'Alur Deploy': bab/17-deploy/01-alur-deploy.md
+      - 'Build Produksi': bab/17-deploy/02-build-produksi.md
+      - 'Lazy Loading (Code Splitting)': bab/17-deploy/03-lazy-loading-code-splitting.md
+      - 'Pengaturan Server': bab/17-deploy/04-pengaturan-server.md
+      - 'Kode Lengkap': bab/17-deploy/05-kode-lengkap.md
+  - 'TanStack Query (React Query)':
+      - bab/18-tanstack-query/index.md
+      - 'Apa & Kenapa?': bab/18-tanstack-query/01-apa-kenapa.md
+      - 'Setup': bab/18-tanstack-query/02-setup.md
+      - '`useQuery`': bab/18-tanstack-query/03-usequery.md
+      - '`useMutation`': bab/18-tanstack-query/04-usemutation.md
+      - 'Optimistic Update': bab/18-tanstack-query/05-optimistic-update.md
+      - 'Kode Lengkap': bab/18-tanstack-query/06-kode-lengkap.md
+
+# --- Plugins ----------------------------------------------------------------
+plugins:
+  - search
+
+# --- Markdown extensions (shared) ------------------------------------------
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+# --- Custom assets (shared) -------------------------------------------------
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  # Vendored, pinned Mermaid 11.17.2 (docs/assets/vendor/mermaid/VERSION.txt).
+  # Material uses this global instead of fetching Mermaid from unpkg.
+  # Keep it BEFORE the MathJax CDN script so a slow CDN cannot delay diagrams.
+  - assets/vendor/mermaid/mermaid.min.js
+  - javascripts/mermaid-config.js
+  - javascripts/mathjax.js
+  # Pinned MathJax; requires network access (CDN). See README for vendoring.
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+
+# --- Validation: broken links/anchors fail `mkdocs build --strict` ----------
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn

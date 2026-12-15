@@ -1,0 +1,5 @@
+.paragraph { margin: 0 0 0.75rem; }
+.label { display: block; margin-bottom: 0.25rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #c1b9a4; }
+.input { width: 100%; box-sizing: border-box; padding: 0.5rem 0.75rem; border: 1px solid transparent; border-radius: 4px; background: #d1d5db; color: #111827; }
+.label.invalid { color: #f87171; }
+.input.invalid { background: #fed2d2; border-color: #ef4444; color: #ef4444; }

@@ -1,0 +1,12 @@
+body { margin: 0; background: #1f2937; color: #e5e7eb; font-family: system-ui, sans-serif; padding: 1.5rem 0 2rem; }
+#header { text-align: center; margin-bottom: 1rem; }
+#header h1 { font-size: 1.6rem; margin: 0; color: #2dd4bf; letter-spacing: .1em; text-transform: uppercase; }
+#user-input { max-width: 36rem; margin: 0 auto 1.2rem; padding: 1rem; background: linear-gradient(#134e4a, #115e59); border-radius: 6px; }
+.input-group { display: flex; gap: 1.5rem; justify-content: center; }
+.input-group p { margin: .4rem 0; flex: 1; }
+label { display: block; font-size: .65rem; font-weight: 700; text-transform: uppercase; color: #99f6e4; margin-bottom: .2rem; }
+input { width: 100%; box-sizing: border-box; padding: .4rem; border: 0; border-radius: 4px; background: #f0fdfa; color: #134e4a; }
+#result { border-collapse: collapse; margin: 0 auto; width: 36rem; text-align: right; font-size: .8rem; }
+#result th { color: #5eead4; padding: .3rem; }
+#result td { padding: .3rem; border-top: 1px solid #374151; }
+.center { text-align: center; color: #fca5a5; }

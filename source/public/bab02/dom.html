@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Manipulasi DOM</title>
+    <style>
+      body { margin: 0; padding: 16px; font-family: system-ui, sans-serif; background: #eef2f7; color: #1e293b; }
+      #wrap { width: 560px; margin: 0 auto; background: #fff; border: 1px solid #dbe3ee; border-radius: 10px; padding: 14px 18px 16px; box-sizing: border-box; }
+      .shell-title { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #64748b; margin-bottom: 10px; }
+      button { padding: .4rem .9rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; cursor: pointer; }
+      #hasil { margin-top: 10px; min-height: 1.4em; font-weight: 700; color: #16a34a; }
+    </style>
+  </head>
+  <body>
+    <div id="wrap">
+      <div class="shell-title">Bab 2 · Manipulasi DOM (cara klasik)</div>
+      <ul>
+        <li>Sports</li>
+        <li>Cooking</li>
+        <li>Reading</li>
+      </ul>
+      <button id="hapus">Hapus daftar</button>
+      <div id="hasil"></div>
+    </div>
+    <script>
+      document.getElementById('hapus').addEventListener('click', () => {
+        document.querySelector('ul').remove();
+        document.getElementById('hasil').textContent = 'Elemen <ul> dihapus lewat querySelector().remove()';
+      });
+    </script>
+  </body>
+</html>
