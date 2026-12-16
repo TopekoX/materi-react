@@ -1,19 +1,25 @@
-import { use } from 'react';
-import { CartContext } from '../store/cart-context.jsx';
-import { rupiah } from '../products.js';
+import { useContext } from 'react';
+import { CartContext } from '../store/shopping-cart-context.jsx';
 
 export default function Cart() {
-  const { items, updateItemQuantity } = use(CartContext);
-  const total = items.reduce((sum, item) => sum + item.price * item.quantity, 0);
+  const { items, updateItemQuantity } = useContext(CartContext);
+
+  const totalPrice = items.reduce(
+    (acc, item) => acc + item.price * item.quantity,
+    0
+  );
 
   return (
     <div id="cart">
-      {items.length === 0 && <p>Belum ada barang di keranjang.</p>}
+      {items.length === 0 && <p>No items in cart!</p>}
       {items.length > 0 && (
         <ul id="cart-items">
           {items.map((item) => (
             <li key={item.id}>
-              <span>{item.name} ({rupiah(item.price)})</span>
+              <div>
+                <span>{item.name}</span>
+                <span> (${item.price.toFixed(2)})</span>
+              </div>
               <div className="cart-item-actions">
                 <button onClick={() => updateItemQuantity(item.id, -1)}>-</button>
                 <span>{item.quantity}</span>
@@ -23,7 +29,9 @@ export default function Cart() {
           ))}
         </ul>
       )}
-      <p id="cart-total-price">Total: <strong>{rupiah(total)}</strong></p>
+      <p id="cart-total-price">
+        Cart Total: <strong>${totalPrice.toFixed(2)}</strong>
+      </p>
     </div>
   );
 }

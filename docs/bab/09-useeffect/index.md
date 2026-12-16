@@ -1,16 +1,36 @@
 # Side Effects & `useEffect`
 
-Tidak semua pekerjaan aplikasi berupa menggambar tampilan. Ada pekerjaan "di samping" seperti mengatur timer, membaca lokasi, atau menyimpan data. Bab ini mengajarkan **useEffect**, alat resmi React untuk menangani pekerjaan semacam itu dengan aman.
+> **Sesuai video:** Section 11 · lecture 178–193
 
+## Pengantar
 
+Bab ini mengikuti Section 11 kursus. Lewat aplikasi **PlacePicker**, kita mengenal **side effect**, kapan memakai **`useEffect`** (dan kapan tidak), dependensi, fungsi **cleanup**, serta **`useCallback`**.
+
+Demo: `cd source && npm install && npm run dev`, lalu buka `/?demo=bab09`. Tahap video bisa dibuka dengan `&step=` (loop, redundant, open-prop, in-render, empty-deps, esc, no-cleanup, cleanup, function-deps, use-callback, interval-no-cleanup, interval). Data disimpan di `localStorage`; hapus kunci `selectedPlaces` untuk mengulang dari awal.
+
+```mermaid
+flowchart LR
+    A[Side effect] --> B[useEffect]
+    B --> C[Dependensi]
+    C --> D[Cleanup]
+    D --> E[useCallback]
+```
 
 ## Sub-bab
 
-- [Apa itu Side Effect?](01-apa-itu-side-effect.md)
-- [Dasar `useEffect`](02-dasar-useeffect.md)
-- [Tidak Semua Side Effect Butuh useEffect](03-tidak-semua-side-effect-butuh-useeffect.md)
-- [Dependensi Efek](04-dependensi-efek.md)
-- [Fungsi Cleanup](05-fungsi-cleanup.md)
-- [Dependensi Fungsi & `useCallback`](06-dependensi-fungsi-usecallback.md)
-- [Contoh: Progress Bar dengan Interval](07-contoh-progress-bar-dengan-interval.md)
-- [Kode Lengkap](08-kode-lengkap.md)
+- [Pengantar Section & Proyek Awal](01-pengantar-proyek.md)
+- [Apa Itu Side Effect?](02-apa-itu-side-effect.md)
+- [Masalah Side Effect: Infinite Loop](03-infinite-loop.md)
+- [Menggunakan `useEffect`](04-memakai-useeffect.md)
+- [Tidak Semua Side Effect Butuh `useEffect`](05-tidak-semua-butuh-useeffect.md)
+- [Contoh Lain: `useEffect` Tidak Diperlukan](06-useeffect-tidak-diperlukan.md)
+- [Menyiapkan Kasus Lain: Prop `open`](07-menyiapkan-kasus-lain.md)
+- [Sinkronisasi dengan API Browser](08-sinkronisasi-dengan-api-browser.md)
+- [Memahami Dependensi Efek](09-dependensi-efek.md)
+- [Menyiapkan Masalah Timer](10-masalah-timer.md)
+- [Fungsi Cleanup pada `useEffect`](11-fungsi-cleanup.md)
+- [Masalah Dependensi Objek & Fungsi](12-dependensi-fungsi.md)
+- [Hook `useCallback`](13-usecallback.md)
+- [Contoh Cleanup Lain: Progress Bar](14-progress-bar.md)
+- [Mengoptimalkan Pembaruan State](15-optimasi-state.md)
+- [Kode Lengkap](16-kode-lengkap.md)

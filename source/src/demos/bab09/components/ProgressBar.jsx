@@ -5,7 +5,7 @@ export default function ProgressBar({ timer }) {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      setRemainingTime((prev) => prev - 10);
+      setRemainingTime((prevTime) => prevTime - 10);
     }, 10);
 
     return () => {

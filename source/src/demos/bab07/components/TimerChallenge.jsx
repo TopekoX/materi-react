@@ -19,7 +19,7 @@ export default function TimerChallenge({ title, targetTime }) {
 
   function handleStart() {
     timer.current = setInterval(() => {
-      setTimeRemaining((prev) => prev - 10);
+      setTimeRemaining((prevTimeRemaining) => prevTimeRemaining - 10);
     }, 10);
   }
 
@@ -30,10 +30,17 @@ export default function TimerChallenge({ title, targetTime }) {
 
   return (
     <>
-      <ResultModal ref={dialog} targetTime={targetTime} remainingTime={timeRemaining} onReset={handleReset} />
+      <ResultModal
+        ref={dialog}
+        targetTime={targetTime}
+        remainingTime={timeRemaining}
+        onReset={handleReset}
+      />
       <section className="challenge">
         <h2>{title}</h2>
-        <p className="challenge-time">{targetTime} second{targetTime > 1 ? 's' : ''}</p>
+        <p className="challenge-time">
+          {targetTime} second{targetTime > 1 ? 's' : ''}
+        </p>
         <p>
           <button onClick={timerIsActive ? handleStop : handleStart}>
             {timerIsActive ? 'Stop' : 'Start'} Challenge

@@ -1,1 +1,8 @@
 @import "tailwindcss";
+
+/* Tailwind v4: pengganti theme.extend.fontFamily di tailwind.config.js (v3) */
+@theme {
+  --font-title: Georgia, cursive;
+}
+
+body { min-height: 100vh; background: linear-gradient(#27231c, #3b3425); color: #e7e5e4; }

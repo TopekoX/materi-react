@@ -29,7 +29,7 @@ Proyek **Belajar React**: buku MkDocs (Material) berbahasa Indonesia, mengikuti 
 
 Kursus Udemy sudah dibuka di tab Chrome milik pengguna. Transkrip tersedia untuk lecture berupa video (`[data-purpose="transcript-cue"]`). Cara yang berhasil: di tab Udemy, pasang helper JS yang mengklik item kurikulum, menunggu ~3,5 detik, mengumpulkan teks cue, menyembunyikan `<main>` dan menaruh transkrip di dalam `<main>`, lalu panggil `get_page_text` (~7K karakter per lecture; batch 3–4 per `browser_batch`). Hanya section yang sedang dibuka yang item kurikulumnya ada di DOM, jadi buka dulu section-nya. Jangan hapus node `course-overview` (merusak halaman) dan jangan `fetch` ke server lokal (membuat tab macet).
 
-Peta bab ↔ section kursus: 1=S1, 2=S2, 3=S3, 4=S4+S5, 5=S6, 6=S7, 7=S8, 8=S10, 9=S11, 10=S13, 11=S15, 12=S16, 13=S17/18, 14=S20/21, 15=S22, 16=S23, 17=S24, 18=S25. Section yang belum tercakup: S9, S12, S14, S19, S26 dst. (termasuk S32 TypeScript). Status: Bab 1–4 sudah disesuaikan dengan transkrip; Bab 5–18 belum.
+Peta bab ↔ section kursus: 1=S1, 2=S2, 3=S3, 4=S4+S5, 5=S6, 6=S7, 7=S8, 8=S10, 9=S11, 10=S13, 11=S15, 12=S16, 13=S17/18, 14=S20/21, 15=S22, 16=S23, 17=S24, 18=S25. Section yang belum tercakup: S9, S12, S14, S19, S26 dst. (termasuk S32 TypeScript). Status: Bab 1–9 sudah disesuaikan dengan transkrip; Bab 10–18 belum.
 
 Catatan scraping: halaman Udemy sering rusak (hanya footer) setelah beberapa lecture; muat ulang URL **tanpa `#overview`**, simpan helper JS di `localStorage` lalu `eval(localStorage.h)`, dan panggil `__restore()` tepat setelah `get_page_text`. Lecture berlabel "Start" (artikel/latihan) tidak punya cue; "Play" dengan 0 cue = gagal muat, ulangi.
 

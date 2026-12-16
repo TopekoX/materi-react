@@ -146,52 +146,85 @@ nav:
       - 'Kode Lengkap': bab/04-deep-dive/43-kode-lengkap.md
   - 'Styling Komponen React':
       - bab/05-styling/index.md
-      - 'Memecah CSS ke Beberapa File': bab/05-styling/01-memecah-css-ke-beberapa-file.md
-      - 'CSS Vanilla: Kelebihan dan Kekurangan': bab/05-styling/02-css-vanilla-kelebihan-dan-kekurangan.md
-      - 'CSS Vanilla Tidak Ter-scope ke Komponen': bab/05-styling/03-css-vanilla-tidak-ter-scope-ke-komponen.md
-      - 'Inline Style': bab/05-styling/04-inline-style.md
-      - 'Style Inline Dinamis & Bersyarat': bab/05-styling/05-style-inline-dinamis-bersyarat.md
-      - 'Class CSS Dinamis dan Bersyarat': bab/05-styling/06-class-css-dinamis-dan-bersyarat.md
-      - 'CSS Modules: CSS yang Ter-scope': bab/05-styling/07-css-modules-css-yang-ter-scope.md
-      - 'Tailwind CSS': bab/05-styling/08-tailwind-css.md
-      - 'Perbandingan Teknik': bab/05-styling/09-perbandingan-teknik.md
-      - 'Kode Lengkap': bab/05-styling/10-kode-lengkap.md
+      - 'Pengantar Section & Proyek Awal': bab/05-styling/01-pengantar-proyek-awal.md
+      - 'Memecah CSS ke Beberapa File': bab/05-styling/02-memecah-css-ke-beberapa-file.md
+      - 'CSS Vanilla: Kelebihan dan Kekurangan': bab/05-styling/03-css-vanilla-kelebihan-dan-kekurangan.md
+      - 'CSS Vanilla Tidak Ter-scope ke Komponen': bab/05-styling/04-css-vanilla-tidak-ter-scope-ke-komponen.md
+      - 'Inline Style': bab/05-styling/05-inline-style.md
+      - 'Style Inline Dinamis & Bersyarat': bab/05-styling/06-style-inline-dinamis-bersyarat.md
+      - 'Class CSS Dinamis dan Bersyarat': bab/05-styling/07-class-css-dinamis-dan-bersyarat.md
+      - 'CSS Modules: CSS yang Ter-scope': bab/05-styling/08-css-modules-css-yang-ter-scope.md
+      - 'Mengenal Styled Components': bab/05-styling/09-mengenal-styled-components.md
+      - 'Komponen Fleksibel dengan Styled Components': bab/05-styling/10-komponen-fleksibel-dengan-styled-components.md
+      - 'Styling Dinamis & Bersyarat dengan Styled Components': bab/05-styling/11-style-dinamis-dengan-styled-components.md
+      - 'Styled Components: Pseudo Selector, Nested Rules & Media Query': bab/05-styling/12-pseudo-selector-nested-media-query.md
+      - 'Membuat Komponen Reusable & Kombinasi Komponen': bab/05-styling/13-komponen-reusable-dan-kombinasi.md
+      - 'Mengenal Tailwind CSS': bab/05-styling/14-mengenal-tailwind-css.md
+      - 'Menambahkan & Memakai Tailwind di Proyek React': bab/05-styling/15-menambahkan-dan-memakai-tailwind.md
+      - 'Tailwind: Media Query & Pseudo Selector': bab/05-styling/16-media-query-dan-pseudo-selector-tailwind.md
+      - 'Styling Dinamis & Bersyarat dengan Tailwind': bab/05-styling/17-style-dinamis-dengan-tailwind.md
+      - 'Memigrasikan Aplikasi ke Tailwind': bab/05-styling/18-migrasi-aplikasi-ke-tailwind.md
+      - 'Tailwind CSS: Kelebihan dan Kekurangan': bab/05-styling/19-tailwind-kelebihan-dan-kekurangan.md
+      - 'Kode Lengkap': bab/05-styling/20-kode-lengkap.md
   - 'Debugging Aplikasi React':
       - bab/06-debugging/index.md
-      - 'Memahami Pesan Error': bab/06-debugging/01-memahami-pesan-error.md
-      - 'Bekerja dengan Stack Trace dan `console.log`': bab/06-debugging/02-bekerja-dengan-stack-trace-dan-console-l.md
-      - 'Kasus Nyata: Daftar yang Tidak Bertambah': bab/06-debugging/03-kasus-nyata-daftar-yang-tidak-bertambah.md
-      - 'Memperbaiki Bug `key`': bab/06-debugging/04-memperbaiki-bug-key.md
-      - 'StrictMode': bab/06-debugging/05-strictmode.md
-      - 'React Developer Tools': bab/06-debugging/06-react-developer-tools.md
-      - 'Breakpoint dan `debugger`': bab/06-debugging/07-breakpoint-dan-debugger.md
-      - 'Kode Lengkap': bab/06-debugging/08-kode-lengkap.md
+      - 'Pengantar Debugging & Proyek Awal': bab/06-debugging/01-pengantar-proyek-awal.md
+      - 'Memahami Pesan Error React': bab/06-debugging/02-memahami-pesan-error.md
+      - 'Debugger Browser & Breakpoint': bab/06-debugging/03-debugger-dan-breakpoint.md
+      - 'React Strict Mode': bab/06-debugging/04-strict-mode.md
+      - 'React Developer Tools': bab/06-debugging/05-react-devtools.md
+      - 'Kode Lengkap': bab/06-debugging/06-kode-lengkap.md
   - 'Refs & Portals':
       - bab/07-refs-portals/index.md
-      - 'Refs: Mengakses Elemen HTML': bab/07-refs-portals/01-refs-mengakses-elemen-html.md
-      - 'Ref vs State': bab/07-refs-portals/02-ref-vs-state.md
-      - 'Ref untuk Nilai Non-DOM (Timer)': bab/07-refs-portals/03-ref-untuk-nilai-non-dom-timer.md
-      - 'Forwarding Ref & `useImperativeHandle`': bab/07-refs-portals/04-forwarding-ref-useimperativehandle.md
-      - 'Portals': bab/07-refs-portals/05-portals.md
-      - 'Kode Lengkap — Timer Challenge': bab/07-refs-portals/06-kode-lengkap-timer-challenge.md
+      - 'Pengantar Refs & Portals dan Proyek Awal': bab/07-refs-portals/01-pengantar-proyek-awal.md
+      - 'Pengulangan: Input Pemain dengan State (Two-Way Binding)': bab/07-refs-portals/02-input-pemain-dengan-state.md
+      - 'Mengenal Refs: Mengakses Elemen HTML': bab/07-refs-portals/03-mengenal-refs.md
+      - 'Memanipulasi DOM Lewat Ref': bab/07-refs-portals/04-memanipulasi-dom-lewat-ref.md
+      - 'Refs vs State': bab/07-refs-portals/05-refs-vs-state.md
+      - 'Menambahkan Tantangan ke Proyek': bab/07-refs-portals/06-menambahkan-tantangan.md
+      - 'Mengatur Timer & State': bab/07-refs-portals/07-timer-dan-state.md
+      - 'Memakai Ref untuk Nilai Selain Elemen DOM': bab/07-refs-portals/08-ref-untuk-nilai-selain-dom.md
+      - 'Menambahkan Komponen Modal': bab/07-refs-portals/09-menambahkan-komponen-modal.md
+      - 'Meneruskan Ref ke Komponen Buatan Sendiri': bab/07-refs-portals/10-meneruskan-ref-ke-komponen-sendiri.md
+      - 'Membuka API Komponen dengan useImperativeHandle': bab/07-refs-portals/11-useimperativehandle.md
+      - 'Contoh Lain: Kapan Memakai Refs & State': bab/07-refs-portals/12-kapan-memakai-refs-dan-state.md
+      - 'Berbagi State Antar Komponen': bab/07-refs-portals/13-berbagi-state-ke-modal.md
+      - 'Menyempurnakan Result Modal': bab/07-refs-portals/14-menyempurnakan-result-modal.md
+      - 'Memahami Portals': bab/07-refs-portals/15-portals.md
+      - 'Kode Lengkap': bab/07-refs-portals/16-kode-lengkap.md
   - 'Context API & useReducer':
       - bab/08-context-reducer/index.md
-      - 'Masalah Prop Drilling': bab/08-context-reducer/01-masalah-prop-drilling.md
-      - 'Membuat Context': bab/08-context-reducer/02-membuat-context.md
-      - 'Menyediakan & Menghubungkan ke State': bab/08-context-reducer/03-menyediakan-menghubungkan-ke-state.md
-      - 'Mengonsumsi Context': bab/08-context-reducer/04-mengonsumsi-context.md
-      - '`useReducer`': bab/08-context-reducer/05-usereducer.md
-      - 'Kode Lengkap': bab/08-context-reducer/06-kode-lengkap.md
+      - 'Memahami Prop Drilling & Gambaran Proyek': bab/08-context-reducer/01-prop-drilling.md
+      - 'Komposisi Komponen sebagai Solusi': bab/08-context-reducer/02-komposisi-komponen.md
+      - 'Memperkenalkan Context API': bab/08-context-reducer/03-memperkenalkan-context-api.md
+      - 'Membuat & Menyediakan Context': bab/08-context-reducer/04-membuat-dan-menyediakan-context.md
+      - 'Mengonsumsi Context': bab/08-context-reducer/05-mengonsumsi-context.md
+      - 'Menghubungkan Context ke State': bab/08-context-reducer/06-menghubungkan-context-ke-state.md
+      - 'Cara Lain Mengonsumsi Context: `Consumer`': bab/08-context-reducer/07-consumer-component.md
+      - 'Apa yang Terjadi Saat Nilai Context Berubah?': bab/08-context-reducer/08-saat-nilai-context-berubah.md
+      - 'Memigrasikan Seluruh Aplikasi ke Context API': bab/08-context-reducer/09-migrasi-ke-context.md
+      - 'Memindahkan Context & State ke Komponen Provider': bab/08-context-reducer/10-provider-terpisah.md
+      - 'Mengenal Hook `useReducer`': bab/08-context-reducer/11-mengenal-usereducer.md
+      - 'Mengirim Action & Memperbarui State dengan `useReducer`': bab/08-context-reducer/12-dispatch-action.md
+      - 'Kode Lengkap': bab/08-context-reducer/13-kode-lengkap.md
   - 'Side Effects & `useEffect`':
       - bab/09-useeffect/index.md
-      - 'Apa itu Side Effect?': bab/09-useeffect/01-apa-itu-side-effect.md
-      - 'Dasar `useEffect`': bab/09-useeffect/02-dasar-useeffect.md
-      - 'Tidak Semua Side Effect Butuh useEffect': bab/09-useeffect/03-tidak-semua-side-effect-butuh-useeffect.md
-      - 'Dependensi Efek': bab/09-useeffect/04-dependensi-efek.md
-      - 'Fungsi Cleanup': bab/09-useeffect/05-fungsi-cleanup.md
-      - 'Dependensi Fungsi & `useCallback`': bab/09-useeffect/06-dependensi-fungsi-usecallback.md
-      - 'Contoh: Progress Bar dengan Interval': bab/09-useeffect/07-contoh-progress-bar-dengan-interval.md
-      - 'Kode Lengkap': bab/09-useeffect/08-kode-lengkap.md
+      - 'Pengantar Section & Proyek Awal': bab/09-useeffect/01-pengantar-proyek.md
+      - 'Apa Itu Side Effect?': bab/09-useeffect/02-apa-itu-side-effect.md
+      - 'Masalah Side Effect: Infinite Loop': bab/09-useeffect/03-infinite-loop.md
+      - 'Menggunakan `useEffect`': bab/09-useeffect/04-memakai-useeffect.md
+      - 'Tidak Semua Side Effect Butuh `useEffect`': bab/09-useeffect/05-tidak-semua-butuh-useeffect.md
+      - 'Contoh Lain: `useEffect` Tidak Diperlukan': bab/09-useeffect/06-useeffect-tidak-diperlukan.md
+      - 'Menyiapkan Kasus Lain: Prop `open`': bab/09-useeffect/07-menyiapkan-kasus-lain.md
+      - 'Sinkronisasi dengan API Browser': bab/09-useeffect/08-sinkronisasi-dengan-api-browser.md
+      - 'Memahami Dependensi Efek': bab/09-useeffect/09-dependensi-efek.md
+      - 'Menyiapkan Masalah Timer': bab/09-useeffect/10-masalah-timer.md
+      - 'Fungsi Cleanup pada `useEffect`': bab/09-useeffect/11-fungsi-cleanup.md
+      - 'Masalah Dependensi Objek & Fungsi': bab/09-useeffect/12-dependensi-fungsi.md
+      - 'Hook `useCallback`': bab/09-useeffect/13-usecallback.md
+      - 'Contoh Cleanup Lain: Progress Bar': bab/09-useeffect/14-progress-bar.md
+      - 'Mengoptimalkan Pembaruan State': bab/09-useeffect/15-optimasi-state.md
+      - 'Kode Lengkap': bab/09-useeffect/16-kode-lengkap.md
   - 'Di Balik Layar React & Optimasi':
       - bab/10-optimasi/index.md
       - 'Cara React Merender': bab/10-optimasi/01-cara-react-merender.md

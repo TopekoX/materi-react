@@ -1,20 +1,30 @@
-import CartContextProvider from './store/cart-context.jsx';
-import Header from './components/Header.jsx';
-import Cart from './components/Cart.jsx';
-import Product from './components/Product.jsx';
-import { PRODUCTS } from './products.js';
+import FinalApp from './FinalApp.jsx';
+import DrillingApp from './steps/DrillingApp.jsx';
+import CompositionApp from './steps/CompositionApp.jsx';
+import NoValueApp from './steps/NoValueApp.jsx';
+import EmptyValueApp from './steps/EmptyValueApp.jsx';
+import StateValueApp from './steps/StateValueApp.jsx';
+import ConsumerApp from './steps/ConsumerApp.jsx';
+import ReducerStubApp from './steps/ReducerStubApp.jsx';
 import './index.css';
+
+// ?step= menampilkan tahap tertentu di video; tanpa step = versi akhir
+const steps = {
+  'drilling': DrillingApp,
+  'composition': CompositionApp,
+  'no-value': NoValueApp,
+  'empty-value': EmptyValueApp,
+  'state-value': StateValueApp,
+  'consumer': ConsumerApp,
+  'reducer-stub': ReducerStubApp,
+};
+const step = new URLSearchParams(window.location.search).get('step');
+const View = steps[step] ?? FinalApp;
 
 export default function App() {
   return (
-    <CartContextProvider>
-      <Header />
-      <main>
-        <section id="shop">
-          {PRODUCTS.map((p) => <Product key={p.id} {...p} />)}
-        </section>
-        <aside><h2>Keranjang</h2><Cart /></aside>
-      </main>
-    </CartContextProvider>
+    <div id="wrap">
+      <View />
+    </div>
   );
 }

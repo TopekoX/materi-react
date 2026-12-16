@@ -1,17 +1,19 @@
-import { use } from 'react';
-import { CartContext } from '../store/cart-context.jsx';
-import { rupiah } from '../products.js';
+import { useContext } from 'react';
+import { CartContext } from '../store/shopping-cart-context.jsx';
 
 export default function Product({ id, title, price, description }) {
-  const { addItemToCart } = use(CartContext);
+  const { addItemToCart } = useContext(CartContext);
+
   return (
     <article className="product">
-      <div className="product-content">
+      <div>
         <h3>{title}</h3>
-        <p className="product-price">{rupiah(price)}</p>
+        <p className="product-price">${price}</p>
         <p>{description}</p>
       </div>
-      <button onClick={() => addItemToCart(id)}>Tambah</button>
+      <p className="product-actions">
+        <button onClick={() => addItemToCart(id)}>Add to Cart</button>
+      </p>
     </article>
   );
 }

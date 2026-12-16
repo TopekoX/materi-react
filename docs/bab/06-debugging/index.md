@@ -1,20 +1,29 @@
 # Debugging Aplikasi React
 
-Semua programmer menemui bug, dan yang membedakan adalah cara menanganinya. Bab ini membekalimu keterampilan untuk membaca pesan error, menelusuri masalah, dan memakai alat bantu seperti console, StrictMode, dan React DevTools.
+> **Sesuai video:** Section 7 · lecture 126–131
 
+## Pengantar
 
-Bug pasti muncul. Bab ini mengajarkan cara menemukannya: membaca pesan error, memakai console, StrictMode, React DevTools, dan breakpoint. Demonya ada di `source/src/demos/bab06` (`cd source && npm install && npm run dev`):
+Bug pasti muncul; yang membedakan adalah cara menemukannya. Bab ini mengikuti Section 7 kursus dengan proyek **Investment Calculator** yang sengaja diberi bug: membaca pesan error, memakai debugger browser, mengaktifkan StrictMode, dan mengenal React DevTools.
 
-- Versi bug: `http://localhost:5173/?demo=bab06&mode=bug`
-- Versi benar + StrictMode: `http://localhost:5173/?demo=bab06&mode=fixed&strict=1`
+Demo: `cd source && npm install && npm run dev`, lalu buka `/?demo=bab06` (lihat tabel `?step=` di sub-bab pertama).
+
+```mermaid
+flowchart TD
+    A[Ada yang salah] --> B{Ada pesan error?}
+    B -->|Ya| C[Baca pesan + stack trace]
+    B -->|Tidak| D[Persempit dengan logika]
+    D --> E[Breakpoint di tab Sources]
+    C --> F[Perbaiki]
+    E --> F
+    G[StrictMode] -->|memunculkan bug lebih awal| A
+```
 
 ## Sub-bab
 
-- [Memahami Pesan Error](01-memahami-pesan-error.md)
-- [Bekerja dengan Stack Trace dan `console.log`](02-bekerja-dengan-stack-trace-dan-console-l.md)
-- [Kasus Nyata: Daftar yang Tidak Bertambah](03-kasus-nyata-daftar-yang-tidak-bertambah.md)
-- [Memperbaiki Bug `key`](04-memperbaiki-bug-key.md)
-- [StrictMode](05-strictmode.md)
-- [React Developer Tools](06-react-developer-tools.md)
-- [Breakpoint dan `debugger`](07-breakpoint-dan-debugger.md)
-- [Kode Lengkap](08-kode-lengkap.md)
+- [Pengantar Debugging & Proyek Awal](01-pengantar-proyek-awal.md)
+- [Memahami Pesan Error React](02-memahami-pesan-error.md)
+- [Debugger Browser & Breakpoint](03-debugger-dan-breakpoint.md)
+- [React Strict Mode](04-strict-mode.md)
+- [React Developer Tools](05-react-devtools.md)
+- [Kode Lengkap](06-kode-lengkap.md)

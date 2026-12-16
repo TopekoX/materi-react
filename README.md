@@ -52,7 +52,12 @@ Isi tiap bab harus mengikuti video kursus (urutan lecture, contoh, istilah). Sum
 | 2 Penyegaran JavaScript | S2 | Sesuai transkrip (lecture 20 & 24 artikel: tambahan) |
 | 3 Dasar React | S3 | Sesuai transkrip (lecture 39 & 45 tanpa transkrip) |
 | 4 Deep Dive & Proyek Latihan | S4 + S5 | Sesuai transkrip (lecture 72 & 97 tanpa transkrip; berkas `investment.js`/CSS instruktur diganti versi sendiri) |
-| 5–18 | S6 dst. | **Belum disesuaikan dengan video**: ditulis dari judul lecture dan pengetahuan umum; sedang diganti bertahap |
+| 5 Styling | S6 | Sesuai transkrip (artikel lecture 120; latihan kode tidak dibahas; demo memakai Tailwind v4) |
+| 6 Debugging | S7 | Sesuai transkrip (latihan kode 20 tidak dibahas) |
+| 7 Refs & Portals | S8 | Sesuai transkrip (latihan kode 21–25 tidak dibahas) |
+| 8 Context & useReducer | S10 | Sesuai transkrip (latihan kode 26–27 tidak dibahas) |
+| 9 Side Effects & useEffect | S11 | Sesuai transkrip (lokasi disimulasikan di demo) |
+| 10–18 | S13 dst. | **Belum disesuaikan dengan video**: ditulis dari judul lecture dan pengetahuan umum; sedang diganti bertahap |
 
 Bab yang belum diselaraskan akan ditandai ulang setiap kali selesai disesuaikan.
 

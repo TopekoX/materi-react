@@ -1,36 +1,39 @@
 import { useState } from 'react';
+
+import Header from './components/Header.jsx';
+import UserInput from './components/UserInput.jsx';
+import Results from './components/Results.jsx';
+import ResultsCrash from './steps/ResultsCrash.jsx';
+import ResultsGlobal from './steps/ResultsGlobal.jsx';
 import './index.css';
 
-const mode = new URLSearchParams(window.location.search).get('mode') || 'bug';
+// ?step=crash (128), string (129), global (130). Tanpa step = versi sudah diperbaiki.
+const step = new URLSearchParams(window.location.search).get('step');
+const stringBug = step === 'crash' || step === 'string';
+const Table = step === 'crash' ? ResultsCrash : step === 'global' ? ResultsGlobal : Results;
 
-function ShoppingList() {
-  const [items, setItems] = useState(['Apel']);
-  console.log('[render] ShoppingList dirender, jumlah item =', items.length);
+function App() {
+  const [userInput, setUserInput] = useState({
+    initialInvestment: 10000,
+    annualInvestment: 1200,
+    expectedReturn: 6,
+    duration: 10,
+  });
 
-  function handleAddBug() {
-    items.push('Jeruk');          // mutasi langsung pada array state
-    setItems(items);              // referensi sama -> React menganggap tidak ada perubahan
-    console.log('[bug] setelah push, isi array =', JSON.stringify(items));
-  }
-
-  function handleAddFixed() {
-    setItems((prev) => [...prev, 'Jeruk']);  // array baru -> React merender ulang
+  function handleChange(inputIdentifier, newValue) {
+    setUserInput((prevUserInput) => ({
+      ...prevUserInput,
+      [inputIdentifier]: stringBug ? newValue : +newValue,
+    }));
   }
 
   return (
-    <div id="panel">
-      <h1>Debug: Daftar Belanja ({mode === 'bug' ? 'versi bug' : 'versi benar'})</h1>
-      <ul>
-        {items.map((item, i) => (
-          <li key={i}>{item}</li>
-        ))}
-      </ul>
-      <p className="info">Jumlah item di layar: <strong>{items.length}</strong></p>
-      <button onClick={mode === 'bug' ? handleAddBug : handleAddFixed}>Tambah Jeruk</button>
+    <div id="wrap">
+      <Header />
+      <UserInput userInput={userInput} onChange={handleChange} />
+      <Table input={userInput} />
     </div>
   );
 }
 
-export default function App() {
-  return <ShoppingList />;
-}
+export default App;
