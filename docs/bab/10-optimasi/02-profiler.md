@@ -1,91 +1,42 @@
-# Profiler
+# Menganalisis dengan Profiler
+
+> **Sesuai video:** Section 13 · lecture 208 (Analyzing Component Function Executions via React's DevTools Profiler).
 
 ## Pengantar
 
-Aturan pertama optimasi: **jangan menebak, ukur.** Banyak "optimasi" ternyata tidak mempercepat apa pun, atau malah menambah kerumitan. Alat untuk mengukur kinerja render disebut **profiler**.
+Selain `console.log`, ekstensi **React Developer Tools** (sudah dikenalkan di Bab 6) punya tab **Profiler**. Profiler merekam sebuah interaksi lalu menunjukkan komponen mana yang dijalankan ulang dan **kenapa**.
 
-React menyediakan dua cara:
+## Langkah memakainya
 
-1. **Tab *Profiler* di React DevTools** (ekstensi browser): merekam interaksi, lalu menampilkan grafik komponen mana yang dirender, berapa lama, dan **kenapa** dirender.
-2. **Komponen `<Profiler>`** (bawaan React): kita membungkus bagian aplikasi, dan React memanggil fungsi `onRender` kita setiap kali bagian itu dirender, lengkap dengan durasinya.
+1. Pasang ekstensi React Developer Tools, buka DevTools (jangan di jendela *incognito*), pilih tab **Profiler**.
+2. Klik tombol rekam, lakukan interaksi (misalnya **Increment**), lalu hentikan.
+3. Baca hasilnya dalam salah satu tampilan:
+    - **Flamegraph**: menunjukkan hubungan induk-anak dan urutan. `App` paling atas, lalu `Header` dan `Counter`. Komponen **berwarna** dijalankan ulang, yang lain tidak.
+    - **Ranked**: hanya daftar komponen yang dirender ulang.
+4. Di ikon pengaturan, bagian *Profiler*, aktifkan **Record why each component rendered**. Rekam ulang (instruktur sempat perlu memuat ulang halaman), lalu arahkan kursor ke komponen: untuk `Counter` alasannya **hook berubah**, yaitu state-nya.
 
-> **Catatan jujur.** Tab Profiler di DevTools tidak bisa dijalankan pada browser otomasi yang dipakai untuk menyusun materi ini, sehingga **tidak ada tangkapan layar DevTools**. Langkah pemakaiannya dijelaskan secara teks di bawah. Untuk memperlihatkan data nyata, kita memakai cara kedua (`<Profiler>`).
+## Yang terlihat saat Increment
 
-## Memakai tab Profiler di DevTools
-
-1. Pasang ekstensi **React Developer Tools** di Chrome/Firefox.
-2. Buka DevTools (F12) → tab **Profiler**.
-3. Tekan tombol rekam (lingkaran), lakukan interaksi di aplikasi (misalnya mengetik), lalu tekan berhenti.
-4. Pada grafik *flamegraph*, komponen **berwarna** dirender; komponen **abu-abu** tidak. Semakin panjang batangnya, semakin lama durasinya.
-5. Klik komponen untuk melihat **alasan render** (props berubah, state berubah, atau induk dirender). Aktifkan *"Record why each component rendered"* di pengaturan Profiler.
-
-## Memakai `<Profiler>` bawaan
-
-```jsx
-import { Profiler } from 'react';
-
-function onRender(id, phase, actualDuration, baseDuration) {
-  console.log(`${id} · fase: ${phase} · actualDuration: ${actualDuration.toFixed(1)} ms`);
-}
-
-<Profiler id="SlowList" onRender={onRender}>
-  <SlowList n={n} />
-</Profiler>
-```
-
-Dan komponen "lambat" untuk diukur (membuat 4000 elemen):
-
-```jsx
-function SlowList({ n }) {
-  const items = [];
-  for (let i = 0; i < 4000; i++) items.push(<li key={i}>baris {i}</li>);
-  return <ul>{items.slice(0, 3)}<li>... (4000 baris dibuat, {n} dirender)</li></ul>;
-}
-```
-
-## Pembahasan
-
-- **`<Profiler id onRender>`.** `id` adalah label untuk mengenali bagian yang diukur. Pembungkus ini tidak menghasilkan elemen DOM.
-- **`onRender(id, phase, actualDuration, baseDuration)`.** Dipanggil setiap kali komponen di dalamnya (atau anak-anaknya) "meng-commit" pembaruan.
-  - `phase`: `"mount"` (pertama kali) atau `"update"` (render ulang).
-  - `actualDuration`: waktu (ms) yang **benar-benar dihabiskan** untuk merender pembaruan ini.
-  - `baseDuration`: perkiraan waktu bila **seluruh** subpohon dirender tanpa optimasi apa pun.
-- **`SlowList`.** Sengaja dibuat berat (4000 elemen) supaya angkanya terlihat. Hanya 3 baris yang ditampilkan agar halaman tetap ringkas, tetapi 4000 elemen tetap dibuat dan diproses React.
-
-## Output nyata
-
-Tombol *Render ulang* ditekan 3 kali, lalu *Tampilkan hasil ukur* (`/?demo=bab10-steps&step=profiler`):
-
-![Hasil Profiler: mount dan tiga update](../../assets/img/bab10-profiler.png)
+Log nyata dari demo (`step=start`) setelah log dibersihkan dan **Increment** diklik:
 
 ```text
-SlowList · fase: mount · actualDuration: 49.4 ms
-SlowList · fase: update · actualDuration: 54.9 ms
-SlowList · fase: update · actualDuration: 50.3 ms
-SlowList · fase: update · actualDuration: 46.2 ms
+- <Counter /> rendered
+- - Calculating if is prime number
+- - <IconButton /> rendered
+- - - <MinusIcon /> rendered
+- - <CounterOutput /> rendered
+- - <IconButton /> rendered
+- - - <PlusIcon /> rendered
 ```
 
-**Membaca hasil:**
+![Hanya Counter dan anak-anaknya yang dijalankan ulang](../../assets/img/bab10-increment.png)
 
-- Satu `mount` dan tiga `update`, sesuai tiga klik.
-- Tiap render sekitar **50 ms**. Angka persisnya **berbeda di setiap komputer dan setiap percobaan**; yang penting adalah perbandingannya, bukan angka absolut. Di mode pengembangan React juga lebih lambat daripada hasil `build` produksi.
-- 50 ms per render melebihi satu *frame* (±16 ms pada 60 fps), sehingga komponen ini akan terasa tersendat bila dirender sering. Kandidat yang baik untuk dioptimasi.
+`App` dan `Header` tidak ada di log. State yang berubah milik `Counter`, dan eksekusi ulang **tidak merambat ke atas**. Ia merambat **ke bawah**: semua anak `Counter` ikut dijalankan.
 
-## Alur kerja yang disarankan
-
-```mermaid
-flowchart TD
-    A[Aplikasi terasa lambat] --> B[Rekam dengan Profiler]
-    B --> C{Komponen mana yang lama / sering dirender?}
-    C --> D[Pilih teknik: struktur, memo, useMemo, useCallback]
-    D --> E[Ukur lagi]
-    E -- membaik --> F[Selesai]
-    E -- tidak membaik --> G[Kembalikan perubahan]
-```
+!!! note "Tentang tangkapan layar"
+    Buku ini tidak memuat gambar Profiler karena yang difoto hanya halaman demo, bukan panel DevTools. Cobalah langkah di atas di browsermu.
 
 ## Ringkasan
 
-- Ukur sebelum dan sesudah mengoptimasi.
-- DevTools Profiler: rekam, lihat flamegraph dan alasan render.
-- `<Profiler onRender>` memberi data durasi langsung dari kode.
-- Angka milidetik bergantung perangkat; bandingkan sebelum dan sesudah.
+- Profiler menunjukkan komponen yang dirender ulang beserta alasannya.
+- Perubahan state merender komponen itu dan **semua keturunannya**, bukan induknya.

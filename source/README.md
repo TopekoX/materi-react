@@ -30,5 +30,6 @@ Buka demo lewat query string `?demo=<nama>`:
 | `bab07` | `/?demo=bab07&step=name-state` | Bab 7 (Timer Challenge; step: name-state, name-ref, ref-only, ref-crash, static, timeout, let-inside, let-outside, timer-ref, dialog-open, forward; tanpa step = akhir) |
 | `bab08` | `/?demo=bab08&step=drilling` | Bab 8 (toko: Context + useReducer; step: drilling, composition, no-value, empty-value, state-value, consumer, reducer-stub; tanpa step = akhir) |
 | `bab09` | `/?demo=bab09&step=cleanup` | Bab 9 (PlacePicker: useEffect; step: loop, redundant, open-prop, in-render, empty-deps, esc, no-cleanup, cleanup, function-deps, use-callback, interval-no-cleanup, interval; tanpa step = akhir). Lokasi disimulasikan |
-| `bab10` | `/?demo=bab10` | Bab 10 (Counter teroptimasi + penghitung render) |
-| `bab10-steps` | `/?demo=bab10-steps&step=memo` | Bab 10 (step: render, profiler, memo, structure-bad, structure-good, usememo, key-tanpa, key-dengan) |
+| `bab10` | `/?demo=bab10&step=memo` | Bab 10 (Counter *Behind The Scenes* + panel log/DOM; step: start, memo, structure, memo-button, usecallback, usememo, history-index, history-id, reset-effect, batch-stale, batch-wrong, batch-fn; tanpa step = akhir) |
+| `bab11` | `/?demo=bab11&step=get` | Bab 11 (PlacePicker + HTTP; jalankan juga `npm run server:bab11`; step: start, loop, no-image, get, loading (+`&delay=30000`), error, sorted, put-wrong, put, rollback, delete; tanpa step = akhir) |
+| `bab12` | `/?demo=bab12` | Bab 12 (custom hook `useFetch`; jalankan juga `npm run server:bab11`; step: start, no-initial, hook, expose, no-sort, error, inline; tanpa step = akhir) |

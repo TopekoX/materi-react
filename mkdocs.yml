@@ -227,30 +227,45 @@ nav:
       - 'Kode Lengkap': bab/09-useeffect/16-kode-lengkap.md
   - 'Di Balik Layar React & Optimasi':
       - bab/10-optimasi/index.md
-      - 'Cara React Merender': bab/10-optimasi/01-cara-react-merender.md
-      - 'Profiler': bab/10-optimasi/02-profiler.md
-      - '`memo()`': bab/10-optimasi/03-memo.md
+      - 'React Membangun Component Tree': bab/10-optimasi/01-component-tree.md
+      - 'Menganalisis dengan Profiler': bab/10-optimasi/02-profiler.md
+      - 'Menghindari Eksekusi dengan `memo()`': bab/10-optimasi/03-memo.md
       - 'Struktur yang Cerdas': bab/10-optimasi/04-struktur-yang-cerdas.md
-      - '`useCallback` & `useMemo`': bab/10-optimasi/05-usecallback-usememo.md
-      - 'Gunakan `key` untuk Mereset Komponen': bab/10-optimasi/06-gunakan-key-untuk-mereset-komponen.md
-      - 'Kode Lengkap': bab/10-optimasi/07-kode-lengkap.md
+      - '`useCallback()`': bab/10-optimasi/05-usecallback.md
+      - '`useMemo()`': bab/10-optimasi/06-usememo.md
+      - 'Virtual DOM': bab/10-optimasi/07-virtual-dom.md
+      - 'Kenapa `key` Penting saat Mengelola State': bab/10-optimasi/08-key-dan-state.md
+      - '`key` untuk Mereset Komponen': bab/10-optimasi/09-key-untuk-mereset.md
+      - 'State Scheduling & Batching': bab/10-optimasi/10-scheduling-batching.md
+      - 'Optimasi dengan MillionJS': bab/10-optimasi/11-millionjs.md
+      - 'Kode Lengkap': bab/10-optimasi/12-kode-lengkap.md
   - 'Mengirim HTTP Request':
       - bab/11-http/index.md
       - 'Jangan Terhubung Langsung ke Database': bab/11-http/01-jangan-terhubung-langsung-ke-database.md
-      - 'Cara yang SALAH': bab/11-http/02-cara-yang-salah.md
-      - 'GET via `useEffect`, async/await, Loading & Error': bab/11-http/03-get-via-useeffect-async-await-loading-er.md
-      - 'Refaktor: Fungsi HTTP Terpisah': bab/11-http/04-refaktor-fungsi-http-terpisah.md
-      - 'POST / PUT': bab/11-http/05-post-put.md
-      - 'Optimistic Updating': bab/11-http/06-optimistic-updating.md
-      - 'DELETE': bab/11-http/07-delete.md
-      - 'Kode Lengkap': bab/11-http/08-kode-lengkap.md
+      - 'Proyek Awal & Backend': bab/11-http/02-proyek-awal-dan-backend.md
+      - 'Cara yang SALAH': bab/11-http/03-cara-yang-salah.md
+      - 'GET Request lewat `useEffect`': bab/11-http/04-get-lewat-useeffect.md
+      - 'Memakai `async` / `await`': bab/11-http/05-async-await.md
+      - 'Loading State': bab/11-http/06-loading-state.md
+      - 'Menangani Error HTTP': bab/11-http/07-menangani-error.md
+      - 'Mengolah Data yang Diterima': bab/11-http/08-mengolah-data.md
+      - 'Merapikan Kode: `http.js`': bab/11-http/09-http-js.md
+      - 'Mengirim Data (PUT)': bab/11-http/10-mengirim-data.md
+      - 'Optimistic Updating': bab/11-http/11-optimistic-updating.md
+      - 'Menghapus Data': bab/11-http/12-menghapus-data.md
+      - 'Latihan: Memuat Pilihan Pengguna': bab/11-http/13-memuat-pilihan.md
+      - 'Kode Lengkap': bab/11-http/14-kode-lengkap.md
   - 'Custom Hooks':
       - bab/12-custom-hooks/index.md
-      - 'Aturan Hooks': bab/12-custom-hooks/01-aturan-hooks.md
-      - 'Membuat Custom Hook': bab/12-custom-hooks/02-membuat-custom-hook.md
-      - 'Memakai Hook': bab/12-custom-hooks/03-memakai-hook.md
-      - 'Mengekspos Fungsi dari Hook': bab/12-custom-hooks/04-mengekspos-fungsi-dari-hook.md
-      - 'Kode Lengkap': bab/12-custom-hooks/05-kode-lengkap.md
+      - 'Proyek Awal: Kode yang Berulang': bab/12-custom-hooks/01-proyek-awal.md
+      - 'Aturan Hooks': bab/12-custom-hooks/02-aturan-hooks.md
+      - 'Mengapa Perlu Custom Hook': bab/12-custom-hooks/03-mengapa-custom-hook.md
+      - 'Membuat Custom Hook': bab/12-custom-hooks/04-membuat-custom-hook.md
+      - 'Mengelola & Mengembalikan State': bab/12-custom-hooks/05-state-dan-nilai-kembalian.md
+      - 'Mengekspos Fungsi dari Hook': bab/12-custom-hooks/06-mengekspos-fungsi.md
+      - 'Memakai Hook di Banyak Komponen': bab/12-custom-hooks/07-banyak-komponen.md
+      - 'Custom Hook yang Fleksibel': bab/12-custom-hooks/08-hook-yang-fleksibel.md
+      - 'Kode Lengkap': bab/12-custom-hooks/09-kode-lengkap.md
   - 'Form & Input Pengguna':
       - bab/13-forms/index.md
       - 'Menangani Submit': bab/13-forms/01-menangani-submit.md
