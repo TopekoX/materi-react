@@ -268,60 +268,127 @@ nav:
       - 'Kode Lengkap': bab/12-custom-hooks/09-kode-lengkap.md
   - 'Form & Input Pengguna':
       - bab/13-forms/index.md
-      - 'Menangani Submit': bab/13-forms/01-menangani-submit.md
-      - 'Mengambil Nilai: 3 Cara': bab/13-forms/02-mengambil-nilai-3-cara.md
-      - 'Reset Form': bab/13-forms/03-reset-form.md
-      - 'Validasi': bab/13-forms/04-validasi.md
-      - 'Form Actions (React 19)': bab/13-forms/05-form-actions-react-19.md
-      - '`useFormStatus` & `useOptimistic`': bab/13-forms/06-useformstatus-useoptimistic.md
-      - 'Kode Lengkap': bab/13-forms/07-kode-lengkap.md
+      - 'Apa Itu Form dan Apa yang Sulit?': bab/13-forms/01-apa-itu-form.md
+      - 'Menangani Submit Form': bab/13-forms/02-menangani-submit.md
+      - 'Mengambil Nilai: State & Handler Generik': bab/13-forms/03-nilai-via-state.md
+      - 'Mengambil Nilai: Ref': bab/13-forms/04-nilai-via-ref.md
+      - 'Mengambil Nilai: FormData': bab/13-forms/05-nilai-via-formdata.md
+      - 'Mengosongkan Form': bab/13-forms/06-reset-form.md
+      - 'Validasi pada Setiap Ketikan': bab/13-forms/07-validasi-tiap-ketikan.md
+      - 'Validasi saat Kehilangan Fokus (Blur)': bab/13-forms/08-validasi-saat-blur.md
+      - 'Validasi saat Submit': bab/13-forms/09-validasi-saat-submit.md
+      - 'Validasi Bawaan Browser': bab/13-forms/10-validasi-bawaan-browser.md
+      - 'Komponen `Input` yang Dapat Dipakai Ulang': bab/13-forms/11-komponen-input.md
+      - 'Memisahkan Logika Validasi': bab/13-forms/12-memisahkan-validasi.md
+      - 'Custom Hook `useInput` & Library Form': bab/13-forms/13-hook-useinput.md
+      - 'Form Actions: Dasar': bab/13-forms/14-form-actions-dasar.md
+      - 'Validasi di Dalam Action': bab/13-forms/15-validasi-di-action.md
+      - '`useActionState`': bab/13-forms/16-useactionstate.md
+      - 'Mempertahankan Nilai Input': bab/13-forms/17-mempertahankan-nilai.md
+      - 'Proyek OpinionBoard': bab/13-forms/18-proyek-opinionboard.md
+      - 'Action Asinkron': bab/13-forms/19-action-asinkron.md
+      - '`useFormStatus`': bab/13-forms/20-useformstatus.md
+      - 'Banyak Action dalam Satu Form': bab/13-forms/21-banyak-action.md
+      - 'Request HTTP dari Action & `pending`': bab/13-forms/22-request-http-dan-pending.md
+      - '`useOptimistic`': bab/13-forms/23-useoptimistic.md
+      - 'Kode Lengkap': bab/13-forms/24-kode-lengkap.md
   - 'Redux & Redux Toolkit':
       - bab/14-redux/index.md
       - 'Kenapa Redux?': bab/14-redux/01-kenapa-redux.md
       - 'Cara Kerja Redux': bab/14-redux/02-cara-kerja-redux.md
-      - 'Instalasi': bab/14-redux/03-instalasi.md
-      - 'Slice dengan Redux Toolkit': bab/14-redux/04-slice-dengan-redux-toolkit.md
+      - 'Konsep Inti Redux di Node': bab/14-redux/03-konsep-inti-di-node.md
+      - 'Store untuk Aplikasi React': bab/14-redux/04-store-untuk-react.md
       - 'Menyediakan Store': bab/14-redux/05-menyediakan-store.md
-      - 'Membaca & Mengubah State': bab/14-redux/06-membaca-mengubah-state.md
-      - 'Beberapa Slice': bab/14-redux/07-beberapa-slice.md
-      - 'Redux & Kode Asinkron (Thunk)': bab/14-redux/08-redux-kode-asinkron-thunk.md
-      - 'Kode Lengkap': bab/14-redux/09-kode-lengkap.md
+      - 'Membaca Data dengan useSelector': bab/14-redux/06-useselector.md
+      - 'Dispatch Action dengan useDispatch': bab/14-redux/07-usedispatch.md
+      - 'Komponen Class dan connect': bab/14-redux/08-class-based-connect.md
+      - 'Payload pada Action': bab/14-redux/09-payload-action.md
+      - 'Banyak Properti State': bab/14-redux/10-banyak-properti-state.md
+      - 'Memperlakukan State dengan Benar': bab/14-redux/11-state-secara-benar.md
+      - 'Masalah Redux dan Pengenalan Redux Toolkit': bab/14-redux/12-masalah-dan-redux-toolkit.md
+      - 'createSlice': bab/14-redux/13-createslice.md
+      - 'configureStore': bab/14-redux/14-configurestore.md
+      - 'Action Creator Otomatis': bab/14-redux/15-action-creator-otomatis.md
+      - 'Banyak Slice': bab/14-redux/16-banyak-slice.md
+      - 'Membaca dan Dispatch dari Slice Baru': bab/14-redux/17-membaca-dari-slice-baru.md
+      - 'Memecah Kode Store dan Ringkasan': bab/14-redux/18-memecah-kode-store.md
+      - 'Redux dan Side Effect': bab/14-redux/19-redux-dan-side-effect.md
+      - 'Latihan: Slice UI': bab/14-redux/20-latihan-slice-ui.md
+      - 'Latihan: Slice Keranjang': bab/14-redux/21-latihan-slice-keranjang.md
+      - 'Redux dan Kode Asinkron': bab/14-redux/22-redux-dan-kode-async.md
+      - 'Di Mana Menaruh Logika?': bab/14-redux/23-di-mana-menaruh-logika.md
+      - 'useEffect dengan Redux': bab/14-redux/24-useeffect-dengan-redux.md
+      - 'Status HTTP dan Feedback': bab/14-redux/25-status-http-dan-feedback.md
+      - 'Action Creator Thunk': bab/14-redux/26-action-creator-thunk.md
+      - 'Mengambil Data': bab/14-redux/27-mengambil-data.md
+      - 'Redux DevTools dan Ringkasan': bab/14-redux/28-redux-devtools.md
+      - 'Kode Lengkap': bab/14-redux/29-kode-lengkap.md
   - 'Multi-Page SPA dengan React Router':
       - bab/15-router/index.md
       - 'Routing di SPA': bab/15-router/01-routing-di-spa.md
-      - 'Mendefinisikan Route': bab/15-router/02-mendefinisikan-route.md
-      - 'Link & NavLink': bab/15-router/03-link-navlink.md
-      - 'Layout & Nested Routes': bab/15-router/04-layout-nested-routes.md
-      - 'Navigasi Programatik & Parameter': bab/15-router/05-navigasi-programatik-parameter.md
-      - 'Loader: Mengambil Data Sebelum Render': bab/15-router/06-loader-mengambil-data-sebelum-render.md
-      - 'Action: Mengirim Data': bab/15-router/07-action-mengirim-data.md
-      - 'Kode Lengkap': bab/15-router/08-kode-lengkap.md
+      - 'Memasang React Router dan Route Pertama': bab/15-router/02-route-pertama.md
+      - 'Cara Alternatif Mendefinisikan Route': bab/15-router/03-cara-alternatif-route.md
+      - 'Berpindah Halaman dengan Link': bab/15-router/04-link.md
+      - 'Layout dan Nested Routes': bab/15-router/05-layout-dan-nested-routes.md
+      - 'Halaman Error dengan errorElement': bab/15-router/06-errorelement.md
+      - 'Menandai Link Aktif dengan NavLink': bab/15-router/07-navlink.md
+      - 'Navigasi Programatik': bab/15-router/08-navigasi-programatik.md
+      - 'Route Dinamis': bab/15-router/09-route-dinamis.md
+      - 'Path Absolut dan Relatif': bab/15-router/10-path-absolut-relatif.md
+      - 'Index Route': bab/15-router/11-index-route.md
+      - 'Proyek Baru dan Latihan': bab/15-router/12-proyek-baru-dan-latihan.md
+      - 'Solusi Latihan': bab/15-router/13-solusi-latihan.md
+      - 'Mengambil Data dengan loader()': bab/15-router/14-loader-dasar.md
+      - 'Di Mana useLoaderData Boleh Dipakai': bab/15-router/15-useloaderdata-di-mana.md
+      - 'Kapan Loader Dijalankan dan useNavigation': bab/15-router/16-kapan-loader-dijalankan.md
+      - 'Respons di Loader': bab/15-router/17-respons-di-loader.md
+      - 'Error Handling di Loader': bab/15-router/18-error-handling.md
+      - 'Route Dinamis dan Loader': bab/15-router/19-route-dinamis-loader.md
+      - 'Mengirim Data dengan action()': bab/15-router/20-action-mengirim-data.md
+      - 'Status Submit dan Validasi': bab/15-router/21-status-submit-dan-validasi.md
+      - 'Memakai Ulang Action': bab/15-router/22-pakai-ulang-action.md
+      - 'useFetcher': bab/15-router/23-usefetcher.md
+      - 'Menunda Pengambilan Data dengan defer': bab/15-router/24-defer.md
+      - 'Ringkasan Section': bab/15-router/25-ringkasan.md
+      - 'Kode Lengkap': bab/15-router/26-kode-lengkap.md
   - 'Autentikasi di Aplikasi React':
       - bab/16-autentikasi/index.md
       - 'Cara Kerja Autentikasi': bab/16-autentikasi/01-cara-kerja-autentikasi.md
-      - 'Query Parameter untuk Mode Login/Signup': bab/16-autentikasi/02-query-parameter-untuk-mode-login-signup.md
-      - 'Action Login/Signup': bab/16-autentikasi/03-action-login-signup.md
-      - 'Utilitas Token': bab/16-autentikasi/04-utilitas-token.md
-      - 'Melampirkan Token ke Request': bab/16-autentikasi/05-melampirkan-token-ke-request.md
-      - 'Logout': bab/16-autentikasi/06-logout.md
-      - 'UI Berdasar Status Login & Proteksi Route': bab/16-autentikasi/07-ui-berdasar-status-login-proteksi-route.md
-      - 'Auto Logout': bab/16-autentikasi/08-auto-logout.md
-      - 'Kode Lengkap': bab/16-autentikasi/09-kode-lengkap.md
+      - 'Setup Proyek dan Route /auth': bab/16-autentikasi/02-setup-dan-route-auth.md
+      - 'Query Parameter untuk Mode Login/Signup': bab/16-autentikasi/03-query-parameter-mode.md
+      - 'Action Pembuatan Pengguna': bab/16-autentikasi/04-action-signup.md
+      - 'Galat Validasi dan Status Submitting': bab/16-autentikasi/05-galat-validasi-dan-submitting.md
+      - 'Menambahkan Login': bab/16-autentikasi/06-login.md
+      - 'Menyimpan dan Melampirkan Token': bab/16-autentikasi/07-menyimpan-dan-memakai-token.md
+      - 'Menambahkan Logout': bab/16-autentikasi/08-logout.md
+      - 'Mengubah UI Berdasarkan Status Login': bab/16-autentikasi/09-ui-berdasar-status-login.md
+      - 'Proteksi Route': bab/16-autentikasi/10-proteksi-route.md
+      - 'Logout Otomatis dan Kedaluwarsa Token': bab/16-autentikasi/11-logout-otomatis.md
+      - 'Kode Lengkap': bab/16-autentikasi/12-kode-lengkap.md
   - 'Deploy Aplikasi React':
       - bab/17-deploy/index.md
-      - 'Alur Deploy': bab/17-deploy/01-alur-deploy.md
-      - 'Build Produksi': bab/17-deploy/02-build-produksi.md
-      - 'Lazy Loading (Code Splitting)': bab/17-deploy/03-lazy-loading-code-splitting.md
-      - 'Pengaturan Server': bab/17-deploy/04-pengaturan-server.md
-      - 'Kode Lengkap': bab/17-deploy/05-kode-lengkap.md
+      - 'Pengantar dan Langkah-Langkah Deploy': bab/17-deploy/01-pengantar-dan-langkah-deploy.md
+      - 'Memahami dan Menerapkan Lazy Loading': bab/17-deploy/02-lazy-loading.md
+      - 'Membangun Kode untuk Produksi': bab/17-deploy/03-build-produksi.md
+      - 'Deploy ke Static Site Host (Firebase Hosting)': bab/17-deploy/04-deploy-ke-hosting.md
+      - 'Routing Sisi Server dan Konfigurasi yang Dibutuhkan': bab/17-deploy/05-routing-sisi-server-dan-konfigurasi.md
+      - 'Kode Lengkap': bab/17-deploy/06-kode-lengkap.md
   - 'TanStack Query (React Query)':
       - bab/18-tanstack-query/index.md
-      - 'Apa & Kenapa?': bab/18-tanstack-query/01-apa-kenapa.md
-      - 'Setup': bab/18-tanstack-query/02-setup.md
-      - '`useQuery`': bab/18-tanstack-query/03-usequery.md
-      - '`useMutation`': bab/18-tanstack-query/04-usemutation.md
-      - 'Optimistic Update': bab/18-tanstack-query/05-optimistic-update.md
-      - 'Kode Lengkap': bab/18-tanstack-query/06-kode-lengkap.md
+      - 'Pengantar: Apa dan Mengapa TanStack Query': bab/18-tanstack-query/01-pengantar-apa-mengapa.md
+      - 'Instalasi dan `useQuery` Pertama': bab/18-tanstack-query/02-instalasi-usequery.md
+      - 'Cache, `staleTime`, dan `gcTime`': bab/18-tanstack-query/03-cache-staletime-gctime.md
+      - 'Query Key Dinamis dan Pembatalan Request': bab/18-tanstack-query/04-query-key-dinamis-signal.md
+      - 'Query yang Dinonaktifkan: `enabled` dan `isLoading`': bab/18-tanstack-query/05-enabled-isloading.md
+      - 'Mengubah Data dengan `useMutation`': bab/18-tanstack-query/06-usemutation.md
+      - 'Menanggapi Sukses Mutasi dan `invalidateQueries`': bab/18-tanstack-query/07-onsuccess-invalidate.md
+      - 'Tantangan: Halaman Detail dan Hapus': bab/18-tanstack-query/08-tantangan-detail-hapus.md
+      - 'Mematikan Refetch Otomatis: `refetchType`': bab/18-tanstack-query/09-refetchtype.md
+      - 'Konfirmasi Hapus dan Formulir Edit': bab/18-tanstack-query/10-konfirmasi-hapus-edit.md
+      - 'Optimistic Updating': bab/18-tanstack-query/11-optimistic-updating.md
+      - 'Query Key sebagai Input Fungsi Query': bab/18-tanstack-query/12-query-key-sebagai-input.md
+      - 'React Query dan React Router': bab/18-tanstack-query/13-react-query-react-router.md
+      - 'Kode Lengkap': bab/18-tanstack-query/14-kode-lengkap.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

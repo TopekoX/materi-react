@@ -7,11 +7,24 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "server:bab11": "node server/bab11-server.js"
+    "server:bab11": "node server/bab11-server.js",
+    "server:bab13": "node server/bab13-server.js",
+    "server:bab14": "node server/bab14-server.js",
+    "redux:demo": "node redux-demo/redux-demo-2.cjs",
+    "server:bab15": "node server/bab15-server.js",
+    "server:bab16": "node server/bab16-server.js",
+    "server:bab17": "node server/bab17-server.js",
+    "serve:dist": "node server/spa-server.js",
+    "server:bab18": "node server/bab18-server.js"
   },
   "dependencies": {
+    "@reduxjs/toolkit": "^2.16.0",
+    "@tanstack/react-query": "^5.108.8",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
+    "react-redux": "^9.3.1",
+    "react-router-dom": "^6.30.6",
+    "redux": "^5.0.1",
     "styled-components": "^6.7.0"
   },
   "devDependencies": {

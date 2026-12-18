@@ -1,0 +1,130 @@
+#wrap .fx form {
+  width: 90%;
+  max-width: 40rem;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: linear-gradient(180deg, #253c3c, #1d4949);
+  border-radius: 8px;
+  box-shadow: 0 0 16px 1px rgba(0, 0, 0, 0.5);
+}
+
+#wrap .fx .control,
+#wrap .fx fieldset {
+  margin-bottom: 1rem;
+}
+
+#wrap .fx .control.no-margin {
+  margin-bottom: 0;
+}
+
+#wrap .fx .control label {
+  display: block;
+  font-size: 0.8rem;
+  margin-bottom: 0.2rem;
+  color: #9bafaf;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+#wrap .fx .control input {
+  display: block;
+  width: 100%;
+  max-width: 15rem;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1px solid #758a8a;
+  background-color: #869999;
+  color: #142020;
+}
+
+#wrap .fx .control select {
+  display: block;
+  width: 100%;
+  max-width: 15rem;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1px solid #758a8a;
+  background-color: #869999;
+  color: #142020;
+}
+
+#wrap .fx .control:has(input[type='checkbox']) {
+  display: flex;
+  align-items: center;
+}
+
+#wrap .fx .control:has(input[type='checkbox']) label {
+  margin: 0;
+}
+
+#wrap .fx .control input[type='checkbox'] {
+  display: inline-block;
+  width: auto;
+  max-width: none;
+  margin-right: 0.5rem;
+  border-radius: 0;
+  border: none;
+  background-color: transparent;
+  color: #d9e2f1;
+}
+
+#wrap .fx .control-error {
+  color: #ffca99;
+  font-size: 0.8rem;
+  height: 2rem;
+  padding: 0.5rem 0;
+}
+
+#wrap .fx .control-error p {
+  margin: 0;
+}
+
+#wrap .fx .control-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+
+#wrap .fx .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+#wrap .fx .button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: none;
+  background-color: #147b73;
+  color: #d9e2f1;
+  cursor: pointer;
+}
+
+#wrap .fx .button:hover,
+#wrap .fx .button:focus {
+  background-color: #319890;
+}
+
+#wrap .fx .button-flat {
+  background-color: transparent;
+  color: #9cbaba;
+}
+
+#wrap .fx .button-flat:hover,
+#wrap .fx .button-flat:focus {
+  background-color: transparent;
+  color: #869999;
+}
+
+#wrap .fx form { width: 100%; max-width: none; margin: 0; padding: 1.2rem 1.4rem; }
+#wrap .fx { font-family: system-ui, sans-serif; }
+#wrap .fx *, #wrap .ob * { box-sizing: border-box; }
+#wrap .fx h2 { color: #d9e2f1; margin-top: 0; }
+#wrap .fx p { margin: 0 0 .6rem; }
+#wrap .fx p.control { margin-bottom: 1rem; }
+#wrap .fx form p { color: #d9e2f1; }
+#wrap .fx legend { color: #d9e2f1; }

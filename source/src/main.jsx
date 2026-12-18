@@ -4,7 +4,11 @@ import { createRoot } from 'react-dom/client';
 // Tambahkan &strict=1 untuk membungkus demo dengan <StrictMode>
 // Pilih demo lewat query string, contoh: http://localhost:5173/?demo=bab03
 const demos = import.meta.glob('./demos/*/App.jsx');
-const name = new URLSearchParams(window.location.search).get('demo') || 'bab01';
+// Demo bab15/bab15b memakai routing berbasis path: /bab15/<tahap>/...
+const pathDemo = window.location.pathname.split('/')[1];
+const name =
+  new URLSearchParams(window.location.search).get('demo') ||
+  (demos[`./demos/${pathDemo}/App.jsx`] ? pathDemo : 'bab01');
 const loader = demos[`./demos/${name}/App.jsx`];
 
 const root = createRoot(document.getElementById('root'));
