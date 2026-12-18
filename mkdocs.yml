@@ -389,6 +389,16 @@ nav:
       - 'Query Key sebagai Input Fungsi Query': bab/18-tanstack-query/12-query-key-sebagai-input.md
       - 'React Query dan React Router': bab/18-tanstack-query/13-react-query-react-router.md
       - 'Kode Lengkap': bab/18-tanstack-query/14-kode-lengkap.md
+  - 'Dasar Next.js':
+      - bab/19-nextjs-dasar/index.md
+      - 'Pengantar: Apa Itu Next.js': bab/19-nextjs-dasar/01-pengantar-nextjs.md
+      - 'Membuat Proyek Next.js': bab/19-nextjs-dasar/02-membuat-proyek.md
+      - 'Routing Berbasis File dan Server Component': bab/19-nextjs-dasar/03-routing-berbasis-file.md
+      - 'Berpindah Halaman dengan `Link`': bab/19-nextjs-dasar/04-link.md
+      - 'Halaman dan Layout': bab/19-nextjs-dasar/05-halaman-dan-layout.md
+      - 'File Khusus, Komponen Kustom, dan Struktur Folder': bab/19-nextjs-dasar/06-file-khusus-dan-komponen.md
+      - 'Rute Dinamis dan Parameter': bab/19-nextjs-dasar/07-rute-dinamis.md
+      - 'Kode Lengkap': bab/19-nextjs-dasar/08-kode-lengkap.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

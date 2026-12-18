@@ -6,3 +6,5 @@ __pycache__/
 venv-freeze.txt
 node_modules/
 source/dist/
+.next/
+next-env.d.ts

@@ -14,7 +14,7 @@ Proyek **Belajar React**: buku MkDocs (Material) berbahasa Indonesia, mengikuti 
 - `docs/bab/NN-slug/` : satu folder per bab, berisi `index.md` + satu halaman per sub-bab. H1 halaman = judul sub-bab **tanpa nomor**. `nav` di `mkdocs.yml` dibuat dari H1 halaman; perbarui bila halaman ditambah/diganti nama, dan hapus berkas yang usang.
 - Sidebar: tidak ada tulisan "BAB x", tidak ada nomor pada sub-bab, bab → sub-bab bisa dibuka-tutup dengan panah.
 - `docs/assets/img/` : tangkapan layar; dirujuk dari halaman sebagai `../../assets/img/<nama>.png`.
-- `source/` : Vite 6 + React 19 + Tailwind v4. `src/main.jsx` memilih demo lewat `?demo=<nama>` memakai `import.meta.glob('./demos/*/App.jsx')`. Demo bertahap memakai `?step=`. Tabel demo ada di `source/README.md`; tambahkan baris saat membuat demo baru.
+- `source/` : Vite 6 + React 19 + Tailwind v4. `src/main.jsx` memilih demo lewat `?demo=<nama>` memakai `import.meta.glob('./demos/*/App.jsx')`. Demo bertahap memakai `?step=`. Demo Next.js ada di `next-demos/<bab>` (proyek terpisah, port 3100; `npm install && npm run dev`). Tabel demo ada di `source/README.md`; tambahkan baris saat membuat demo baru.
 
 ## Aturan penulisan (semuanya wajib)
 
@@ -29,7 +29,7 @@ Proyek **Belajar React**: buku MkDocs (Material) berbahasa Indonesia, mengikuti 
 
 Kursus Udemy sudah dibuka di tab Chrome milik pengguna. Transkrip tersedia untuk lecture berupa video (`[data-purpose="transcript-cue"]`). Cara yang berhasil: di tab Udemy, pasang helper JS yang mengklik item kurikulum, menunggu ~3,5 detik, mengumpulkan teks cue, menyembunyikan `<main>` dan menaruh transkrip di dalam `<main>`, lalu panggil `get_page_text` (~7K karakter per lecture; batch 3–4 per `browser_batch`). Hanya section yang sedang dibuka yang item kurikulumnya ada di DOM, jadi buka dulu section-nya. Jangan hapus node `course-overview` (merusak halaman) dan jangan `fetch` ke server lokal (membuat tab macet).
 
-Peta bab ↔ section kursus: 1=S1, 2=S2, 3=S3, 4=S4+S5, 5=S6, 6=S7, 7=S8, 8=S10, 9=S11, 10=S13, 11=S15, 12=S16, 13=S17/18, 14=S20/21, 15=S22, 16=S23, 17=S24, 18=S25. Section yang belum tercakup: S9, S12, S14, S19, S26 dst. (termasuk S32 TypeScript). Status: Bab 1–18 sudah disesuaikan dengan transkrip.
+Peta bab ↔ section kursus: 1=S1, 2=S2, 3=S3, 4=S4+S5, 5=S6, 6=S7, 7=S8, 8=S10, 9=S11, 10=S13, 11=S15, 12=S16, 13=S17/18, 14=S20/21, 15=S22, 16=S23, 17=S24, 18=S25, 19=S26 bagian 1 (lecture 428–436; S26 dibagi beberapa bab, lecture 437 dst. = Foodies, belum). Section yang belum tercakup: S9, S12, S14, S19, S26 dst. (termasuk S32 TypeScript). Status: Bab 1–19 sudah disesuaikan dengan transkrip (Bab 19 baru sebagian S26).
 
 Klik item kurikulum lewat tombol `button[aria-label^="Play"]` (klik pada item saja tidak memindahkan lecture). Kode resmi kursus: GitHub `academind/react-complete-guide-course-resources`, folder `code/` (penomoran folder berbeda dari nomor section, mis. S13 = `12 Behind the Scenes`).
 
